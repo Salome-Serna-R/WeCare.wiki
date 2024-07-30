@@ -27,7 +27,7 @@ This week I am going to correct the Vision Board, in addition to organizing the 
 
 I had no problems this week.
 
-**Nicolas Ruiz **
+**Nicolas Ruiz**
 
 1. What work did you complete last week?
 
