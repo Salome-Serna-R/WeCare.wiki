@@ -26,3 +26,17 @@ This week I am going to correct the Vision Board, in addition to organizing the 
 3. Are there any obstacles in the way?
 
 I had no problems this week.
+
+**Nicolas Ruiz **
+
+1. What work did you complete last week?
+
+Last week I were looking for information about possible projects, once decided the project then I helped in the creation on the product vision board along with my teammates.
+
+2. Are you facing any problems or issues?
+
+At the time there haven’t been any issues.
+
+3. What have you planned for this week?
+
+For this week I’m going to do the domain model based on the requirements established this week aswell as the prioritation of these.
