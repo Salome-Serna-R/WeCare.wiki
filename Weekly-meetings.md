@@ -40,3 +40,19 @@ At the time there haven’t been any issues.
 3. What have you planned for this week?
 
 For this week I’m going to do the domain model based on the requirements established this week aswell as the prioritation of these.
+
+
+# Weekly 2: 31-07-2024
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+The last week I worked on the requirements od the project and its priorisation.
+
+2. What are you going to do this week?
+
+This week I have to load the requirements in the backlog.
+
+3. Are there any obstacles in the way?
+
+At the time there haven't been any problems
