@@ -12,3 +12,6 @@
 
 ![Requirements](https://github.com/user-attachments/assets/164c86dc-9a53-43dd-b961-d8ceb2bf5f87)
 ![requirements_priorisation](https://github.com/user-attachments/assets/c2fe279d-a02a-4d78-8e58-a56bb282dc3d)
+
+**Requirements using Excel template**
+https://eafit-my.sharepoint.com/:x:/g/personal/jfalzaed_eafit_edu_co/EQRTKuvuo79Moxc3bl1YIVABhIMWM4FIebvY9oF9iglnFw?e=uMayKE
