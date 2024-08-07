@@ -57,7 +57,7 @@ This week I have to load the requirements in the backlog.
 
 At the time there haven't been any problems
 
-**Nicolas Ruiz Urrea**
+**Nicolas Ruiz**
 
 1. What did you do last week?
 
