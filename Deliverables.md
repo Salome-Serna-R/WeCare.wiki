@@ -2,7 +2,7 @@
 
 ## Domain Model
 
-![Domain_model_1](https://github.com/user-attachments/assets/b445bca1-9548-4bf7-922a-17d8303f316c)
+![Domain_model_1_corrected](https://github.com/user-attachments/assets/71978628-2fef-4707-a4a9-1f897c907716)
 
 ## Product Vision Board
 
