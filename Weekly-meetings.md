@@ -47,7 +47,7 @@ At the time there haven’t been any issues.
 
 1. What did you do last week?
 
-The last week I worked on the requirements od the project and its priorisation.
+The last week I worked on the project requirements, primarily on the proposed template.
 
 2. What are you going to do this week?
 
@@ -70,3 +70,32 @@ This week I will do the corrections of the domain model based on the observation
 3. Are there any obstacles on the way?
 
 I haven't faced any problems at the time.
+
+**Jhon Fredy Alzate**
+
+1. What did you do last week?
+
+Last week I completed the domain model based on the requirements.
+
+2. What are you going to do this week?
+
+This week I will start corrections proposed by the teacher and start looking at the Elevator Pitch.
+
+3. Are there any obstacles on the way?
+
+At the time there haven't been any problems.
+
+# Weekly 2: 31-07-2024
+**Jhon Fredy Alzate**
+
+1. What did you do last week?
+
+Last week I made all the proposed corrections and started working on the Elevator Pitch and Backlog.
+
+2. What are you going to do this week?
+
+This week I will work on the template for delivery 1
+
+3. Are there any obstacles on the way?
+
+This week we suddenly had communication problems when uploading the projects to GITHUB because we already had them ready but without uploading.
