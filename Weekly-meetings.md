@@ -85,7 +85,7 @@ This week I will start corrections proposed by the teacher and start looking at 
 
 At the time there haven't been any problems.
 
-# Weekly 2: 31-07-2024
+# Weekly 3: 07-08-2024
 **Jhon Fredy Alzate**
 
 1. What did you do last week?
@@ -99,3 +99,17 @@ This week I will work on the template for delivery 1
 3. Are there any obstacles on the way?
 
 This week we suddenly had communication problems when uploading the projects to GITHUB because we already had them ready but without uploading.
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+The last week I load the requirments to thw wiki and star to load those ones to the backlog.
+
+2. What are you going to do this week?
+
+This week I have to made the corrections on the priorisation of the requirements and I have to work ont the requirement that is to have an emergency line with contact numbers
+
+3. Are there any obstacles in the way?
+
+In this moment I feel that we are a little bit slow with some weekly homeworks but we will try to catch up.
