@@ -113,3 +113,17 @@ This week I have to made the corrections on the priorisation of the requirements
 3. Are there any obstacles in the way?
 
 In this moment I feel that we are a little bit slow with some weekly homeworks but we will try to catch up.
+
+**Nicolas Ruiz**
+
+1. What did you do last week?
+
+Last week I corrected the domain model based on the recomendations given.
+
+2. What are you going to do this week?
+
+This week I have to do the first requierment which is the form to file the appointments of the users and do part of the guide for the deliverable.
+
+3. Are there any obstacles in the way?
+
+We where unaware that we had to start working already on the page, so we have to work a bit more these days for completing the delivery for the sunday.
