@@ -61,7 +61,7 @@ k) Physical/Mental Considerations: The interface must be accessible and easy to 
 •	We Care: Name of the project in development that refers to a mental health support platform that connects users with mental health professionals.
 
  
-**## 2. References**
+## **2. References**
 
 The We Care Software Requirements Specification (SRS) document includes the following supporting and reference information:
 
@@ -86,7 +86,7 @@ Limited access to professional therapy: With the increase in demand for mental h
 Impact of social isolation: During and after the COVID-19 pandemic, a significant increase in anxiety, depression and other mental health problems has been observed due to social isolation and economic uncertainty. We Care aims to address these problems by providing quick access to emotional support resources and professional advice.
 Lack of personalization in treatment: Traditional methods of mental health support often do not offer personalized solutions. We Care uses questionnaires and personalized recommendations based on data to provide more specific and relevant support for each user.
 
-**## 3. Specific requirements**
+## **3. Specific requirements**
 
 1.	User Login 
 Condition: If a user logs into the web application.
@@ -331,7 +331,7 @@ DR03: The interface must be compatible with major browsers (Chrome, Firefox, Saf
 DR04: Critical services must be available at all times with a 99.9% SLA.
 DR05: The system must be designed to easily integrate new functionalities in the future.
  
-**## 4. Video**
+## **4. Video**
 
 https://youtu.be/2hAnuqBq5U4
 
