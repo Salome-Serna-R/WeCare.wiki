@@ -3,6 +3,7 @@ Deliverable 1
 **1.1.   Purpose**
 
 The purpose of the We Care software is to provide a comprehensive mental health support platform that connects users with certified professionals, offering tools such as diagnostic questionnaires, personalized recommendations, and multimedia resources for emotional support. This project is developed in response to the growing need for fast and effective access to mental health services in a safe and easy-to-use environment, focusing on making the process more intuitive and accessible, with online doctors that simplify the appointment process and reduce the time needed to obtain care.
+
 **1.2.   Scope**
 
 Our project is called WeCare, this web application will provide an online chat where anyone who needs assistance can enter and speak with a doctor who is available at the time who can provide the patient with treatment based on the problem.
