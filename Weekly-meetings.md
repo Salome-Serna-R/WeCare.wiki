@@ -141,4 +141,4 @@ This week I have to do the first requierment which is the form to file the appoi
 
 3. Are there any obstacles in the way?
 
-We where unaware that we had to start working already on the page, so we have to work a bit more these days for completing the delivery for the sunday.
+We where unaware that we had to start working already on the page, so we have to work a bit more these days to complete the delivery for sunday.
