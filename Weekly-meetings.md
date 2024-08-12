@@ -27,15 +27,15 @@ This week I am going to correct the Vision Board, in addition to organizing the 
 
 I had no problems this week.
 
-**Nicolas Ruiz**
+**Nicolas Ruiz Urrea**
 
 1. What did you do last week?
 
-Last week I were looking for information about possible projects, once decided the project then I helped in the creation on the product vision board along with my teammates.
+This is the starting week
 
 2. What are you going to do this week?
 
-For this week I’m going to do the domain model based on the requirements established this week aswell as the prioritation of these.
+This week I will start looking for information about some possible projects and when that is decided I will do the domain model with my teammates.
 
 3. Are there any obstacles in the way?
 
@@ -57,19 +57,19 @@ This week I have to load the requirements in the backlog.
 
 At the time there haven't been any problems
 
-**Nicolas Ruiz**
+**Nicolas Ruiz Urrea**
 
 1. What did you do last week?
 
-Last week I completed the domain model based on the requirements.
+Last week I were looking for information about possible projects, once decided the project then I helped in the creation on the product vision board along with my teammates.
 
 2. What are you going to do this week?
 
-This week I will do the corrections of the domain model based on the observations made last week.
+For this week I’m going to do the domain model based on the requirements established this week aswell as the prioritation of these.
 
-3. Are there any obstacles on the way?
+3. Are there any obstacles in the way?
 
-I haven't faced any problems at the time.
+At the time there haven’t been any issues.
 
 **Jhon Fredy Alzate**
 
@@ -114,7 +114,22 @@ This week I have to made the corrections on the priorisation of the requirements
 
 In this moment I feel that we are a little bit slow with some weekly homeworks but we will try to catch up.
 
-**Nicolas Ruiz**
+**Nicolas Ruiz Urrea**
+
+1. What did you do last week?
+
+Last week I completed the domain model based on the requirements.
+
+2. What are you going to do this week?
+
+This week I will do the corrections of the domain model based on the observations made last week.
+
+3. Are there any obstacles on the way?
+
+I haven't faced any problems at the time.
+
+# Weekly 4: 14-08-2024
+**Nicolas Ruiz Urrea**
 
 1. What did you do last week?
 
