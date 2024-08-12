@@ -12,10 +12,14 @@ The main benefits will be that anyone can access a chat where they can view the 
 **1.3. Product Overview**
 
 •	1.3.1. Product perspective: The system is not part of a larger one, basically, our product provides an easier way to access mental health care, unlike making an appointment, waiting for days, weeks or even months and finally meeting a doctor anywhere in your city, our software could simplify the wait to just a couple of minutes to be able to talk to a doctor in real time through an online chat.
+
 •	1.3.2. Product functions: Even though the main function of our software is online chat, WeCare will also provide multimedia resources such as music or videos that will also help in the treatment process. The user will also be able to make an appointment, as already mentioned, with a specific doctor to start a personalized consultation. The doctor will be able to see the patient's history if he has treated the patient at any time.
+
 •	1.3.3. User characteristics: The main users of our software will be any person that has any mental health disease or that wants assistance about his emotional intelligence, basically the profile of the main user of the web application will be the same as the profile of anyone who wants a psychologist, because our goal is that the web provides the same attention but more accessible.
 The second type of users are going to be the doctors, wich will be the people that will keep the web running because they are the ones that provide the assistance. For a doctor to work with us, he will have to provide a degree certification where it shows that he is able to treat a patient. The doctors don’t need to have any kind of experience, so anyone with a degree can work with us.
+
 •	1.3.4. Limitations:
+
 a) Regulatory Policies: The application must comply with local and international regulations related to data privacy and security, such as GDPR, HIPAA, among others, since it handles sensitive mental health information.
 
 b) Hardware Limitations: Although it is a web application, performance can be affected by the capacity of the server hardware, especially in high-concurrency situations. Scalability will depend on the infrastructure used to host the system.
