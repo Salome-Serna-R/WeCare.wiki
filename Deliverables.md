@@ -10,7 +10,8 @@
 
 ## Requirements priorization
 
-![requirements_priorisation](https://github.com/user-attachments/assets/7f67eb1a-8831-4644-bb40-0e32edb23ae0)
+![requirements_priorisation](https://github.com/user-attachments/assets/6b607d88-4f21-4366-bbb4-3bda3f650fcc)
+
 
 **Requirements using Excel template**
 https://eafit-my.sharepoint.com/:x:/g/personal/jfalzaed_eafit_edu_co/EQRTKuvuo79Moxc3bl1YIVABhIMWM4FIebvY9oF9iglnFw?e=uMayKE
