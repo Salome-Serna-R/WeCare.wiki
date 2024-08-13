@@ -10,7 +10,9 @@
 
 ## Requirements priorization
 
-![requirements_priorisation](https://github.com/user-attachments/assets/6b607d88-4f21-4366-bbb4-3bda3f650fcc)
+![Requirements](https://github.com/user-attachments/assets/95a653a5-6cee-4fb6-8145-cf7cc2e4550b)
+
+![requirements_priorisation](https://github.com/user-attachments/assets/dbc611f2-dd45-4665-8896-83a5df7c7ec4)
 
 
 **Requirements using Excel template**
