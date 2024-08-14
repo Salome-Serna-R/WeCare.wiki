@@ -142,3 +142,17 @@ This week I have to do the first requierment which is the form to file the appoi
 3. Are there any obstacles in the way?
 
 We where unaware that we had to start working already on the page, so we have to work a bit more these days to complete the delivery for sunday.
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+The last week I corrected the requiriments priorisation and finish my part for the first deliverable.
+
+2. What are you going to do this week?
+
+This week I have to upload the requirements correction on the backlog with its respective sprint and assign it to the different team members.
+
+3. Are there any obstacles in the way?
+
+After the first deliverable I feel that we learned a lot how we should to work, so for the moment I don't see any obstacles.
