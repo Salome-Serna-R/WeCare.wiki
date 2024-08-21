@@ -157,6 +157,20 @@ This week I have to upload the requirements correction on the backlog with its r
 
 After the first deliverable I feel that we learned a lot how we should to work, so for the moment I don't see any obstacles.
 
+**Jhon Fredy Alzate Duque**
+
+1. What did you do last week?
+
+Last week I helped with the creation of the Elevator Pitch, I also made my respective points in deliverable 1.
+
+2. What are you going to do this week?
+
+This week I will make the respective corrections suggested by the teacher, in addition to improving the high-level design.
+
+3. Are there any obstacles in the way?
+
+My team has worked very well, so there have been no obstacles.
+
 # Weekly 5: 21-08-2024
 **Nicolas Ruiz Urrea**
 
