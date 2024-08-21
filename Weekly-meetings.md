@@ -1,4 +1,5 @@
 # Weekly 1: 24-07-2024
+
 **Salomé Serna Restrepo**
 
 1. What did you do last week?
@@ -43,6 +44,7 @@ At the time there haven’t been any issues.
 
 
 # Weekly 2: 31-07-2024
+
 **Salomé Serna Restrepo**
 
 1. What did you do last week?
@@ -86,6 +88,7 @@ This week I will start corrections proposed by the teacher and start looking at 
 At the time there haven't been any problems.
 
 # Weekly 3: 07-08-2024
+
 **Jhon Fredy Alzate**
 
 1. What did you do last week?
@@ -129,6 +132,7 @@ This week I will do the corrections of the domain model based on the observation
 I haven't faced any problems at the time.
 
 # Weekly 4: 14-08-2024
+
 **Nicolas Ruiz Urrea**
 
 1. What did you do last week?
@@ -165,13 +169,14 @@ Last week I helped with the creation of the Elevator Pitch, I also made my respe
 
 2. What are you going to do this week?
 
-This week I will make the respective corrections suggested by the teacher, in addition to improving the high-level design.
+This week I will make the respective corrections suggested by the professor for deliverable 1, in addition to starting the high-level design.
 
 3. Are there any obstacles in the way?
 
 My team has worked very well, so there have been no obstacles.
 
 # Weekly 5: 21-08-2024
+
 **Nicolas Ruiz Urrea**
 
 1. What did you do last week?
@@ -185,3 +190,17 @@ This week I am going to start looking a guide of how to do the registration and 
 3. Are there any obstacles in the way?
 
 We need to start looking for another aproach into the project, for example focusing it in the university because the solution we proposed already exist, the real problem is to atract the people to the page for it to work properly.
+
+**Jhon Fredy Alzate Duque**
+
+1. What did you do last week?
+
+Last week I finished completing the requirement that consisted in the creation of an online chat, I finished the creation of the elevator pitch with my colleagues, and I also did some high level design corrections.
+
+2. What are you going to do this week?
+
+This week I will continue working on the online chat in addition to seeing other important requirements.
+
+3. Are there any obstacles in the way?
+
+My team has worked very well, so there have been no obstacles.
