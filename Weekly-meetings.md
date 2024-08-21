@@ -156,3 +156,18 @@ This week I have to upload the requirements correction on the backlog with its r
 3. Are there any obstacles in the way?
 
 After the first deliverable I feel that we learned a lot how we should to work, so for the moment I don't see any obstacles.
+
+# Weekly 5: 21-08-2024
+**Nicolas Ruiz Urrea**
+
+1. What did you do last week?
+
+Last week I finished my requierment, that consisted in the form for the appointments filing and also helped finishing the deliverable 1 format.
+
+2. What are you going to do this week?
+
+This week I am going to start looking a guide of how to do the registration and the login for the page.
+
+3. Are there any obstacles in the way?
+
+We need to start looking for another aproach into the project, for example focusing it in the university because the solution we proposed already exist, the real problem is to atract the people to the page for it to work properly.
