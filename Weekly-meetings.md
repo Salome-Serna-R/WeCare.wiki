@@ -204,3 +204,19 @@ This week I will continue working on the online chat in addition to seeing other
 3. Are there any obstacles in the way?
 
 My team has worked very well, so there have been no obstacles.
+
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+Last week I was thinking of ideas to follow the recommendations made by the teacher in the first deliverable and searching for information
+
+2. What are you going to do this week?
+
+This week I will correct some requirements and organice our homeworks for the next deliverables.
+
+3. Are there any obstacles in the way?
+
+The obstacke I see is the requirements, I feel that is something that we should have very clear now but with the corrections made the last week we have to check it again so I feel that is something that could delay us a little.
+
