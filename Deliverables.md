@@ -19,7 +19,7 @@
 https://eafit-my.sharepoint.com/:x:/g/personal/jfalzaed_eafit_edu_co/EQRTKuvuo79Moxc3bl1YIVABhIMWM4FIebvY9oF9iglnFw?e=uMayKE
 
 
-**High Level Design**
+## **High Level Design**
 
 ![high_level_design](https://github.com/user-attachments/assets/3b08c7c6-d231-45b3-b68f-68f054b9190f)
 
