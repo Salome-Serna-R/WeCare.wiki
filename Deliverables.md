@@ -21,5 +21,6 @@ https://eafit-my.sharepoint.com/:x:/g/personal/jfalzaed_eafit_edu_co/EQRTKuvuo79
 
 ## **High Level Design**
 
-![high_level_design](https://github.com/user-attachments/assets/3b08c7c6-d231-45b3-b68f-68f054b9190f)
+
+![high_level_design](https://github.com/user-attachments/assets/52db041a-6083-48ed-93ad-d5d6cae79f21)
 
