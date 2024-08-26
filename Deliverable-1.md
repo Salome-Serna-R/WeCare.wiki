@@ -4,10 +4,14 @@ Deliverable 1
 
 The purpose of the We Care software is to provide a comprehensive mental health support platform that connects users with certified professionals, offering tools such as diagnostic questionnaires, personalized recommendations, and multimedia resources for emotional support. This project is developed in response to the growing need for fast and effective access to mental health services in a safe and easy-to-use environment, focusing on making the process more intuitive and accessible, with online doctors that simplify the appointment process and reduce the time needed to obtain care.
 
+---
+
 **1.2.   Scope**
 
 Our project is called WeCare, this web application will provide an online chat where anyone who needs assistance can enter and speak with a doctor who is available at the time who can provide the patient with treatment based on the problem.
 The main benefits will be that anyone can access a chat where they can view the psychologists who are online and be able to establish a conversation with them in search of professional help, also if they are looking for more personalized advice they can schedule an appointment with a personalized doctor, in this way it is easier for users to access mental health assistance and in this way, obtain the help that the patient needs in an appropriate time. Our main goal is to make mental health support as simple and intuitive as possible for anyone to access, which can reduce the number of people affected by this type of problems that have been increasing in society either due to lack of access to services or misinformation.
+
+---
 
 **1.3. Product Overview**
 
@@ -41,6 +45,8 @@ The second type of users are going to be the doctors, wich will be the people th
 **j) Security and Safety Considerations:** Data security is paramount, requiring encryption both in transit and at rest. It is also essential to protect the application against common cyber attacks, such as SQL injections, Cross-Site Scripting (XSS) and Cross-Site Request Forgery (CSRF).
 
 **k) Physical/Mental Considerations:** The interface must be accessible and easy to use, considering users with physical or mental disabilities, following the web accessibility guidelines (WCAG). 
+
+---
 
 **1.4. Definitions**
 
