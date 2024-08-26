@@ -93,184 +93,176 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 ## **3. Specific requirements**
 
+
+
 **3.1. External interfaces**
 
 **User Login**
+
 **Purpose Description:** Authenticate users through external authentication providers or internal authentication mechanisms. 
+
 **Input Source:** User credentials. 
+
 **Output Destination:** Authentication status. 
 
-Valid Range, Precision, and/or Tolerance: Correct credentials. 
+**Valid Range, Precision, and/or Tolerance:** Correct credentials. 
 
-Units of Measurement: N/A. 
+**Units of Measurement:** N/A. 
 
-Schedule: Immediate. 
+**Schedule:** Immediate. 
 
-Relations with Other Inputs/Outputs: Interacts with user database and authentication services. 
+**Relations with Other Inputs/Outputs:** Interacts with user database and authentication services. 
 
-Screen Format/Organization: Login form. 
+**Screen Format/Organization:** Login form. 
 
-Window Format/Organization: Dedicated login page. 
+**Window Format/Organization:** Dedicated login page. 
 
-Data Formats: JSON, XML (for APIs). 
+**Data Formats:** JSON, XML (for APIs). 
 
-Command Formats: POST request. 
+**Command Formats:** POST request. 
 
-Final Messages: Success or error messages. 
+**Final Messages:** Success or error messages. 
 
-Registration Verification 
 
-Purpose Description: Send verification emails through an external email service. 
+**Registration Verification**
 
-Input Source: User email address. 
+**Purpose Description:** Send verification emails through an external email service. 
 
-Output Destination: Email service. 
+**Input Source:** User email address. 
 
-Valid Range, Precision, and/or Tolerance: Email delivery confirmation. 
+**Output Destination:** Email service. 
 
-Units of Measurement: N/A. 
+**Valid Range, Precision, and/or Tolerance:** Email delivery confirmation. 
 
-Schedule: Immediate. 
+**Units of Measurement:** N/A. 
 
-Relations with Other Inputs/Outputs: Interacts with email services. 
+**Schedule:** Immediate. 
 
-Screen Format/Organization: Verification status. 
+**Relations with Other Inputs/Outputs:** Interacts with email services. 
 
-Window Format/Organization: Confirmation screen. 
+**Screen Format/Organization:** Verification status. 
 
-Data Formats: JSON, HTML (email content). 
+**Window Format/Organization:** Confirmation screen. 
 
-Command Formats: POST request. 
+**Data Formats:** JSON, HTML (email content). 
 
-Final Messages: Verification email sent or error message. 
+**Command Formats:** POST request. 
 
- 
-
-Real-Time Assistance 
-
-Purpose Description: Provide real-time chat support using an external chat service. 
-
-Input Source: User chat requests. 
-
-Output Destination: Chat service. 
-
-Valid Range, Precision, and/or Tolerance: Real-time communication. 
-
-Units of Measurement: N/A. 
-
-Schedule: 24/7 availability. 
-
-Relations with Other Inputs/Outputs: Integrates with chat service API. 
-
-Screen Format/Organization: Chat interface. 
-
-Window Format/Organization: Chat window. 
-
-Data Formats: JSON, WebSocket (for real-time data). 
-
-Command Formats: WebSocket messages. 
-
-Final Messages: Chat session initiation or error message. 
+**Final Messages:** Verification email sent or error message. 
 
  
+**Real-Time Assistance** 
 
- 
+**Purpose Description:** Provide real-time chat support using an external chat service. 
 
-Patient History Access 
+**Input Source:** User chat requests. 
 
-Purpose Description: Access patient history from an external database or cloud storage. 
+**Output Destination:** Chat service. 
 
-Input Source: Psychologist's request. 
+**Valid Range, Precision, and/or Tolerance:** Real-time communication. 
 
-Output Destination: Patient history database. 
+**Units of Measurement:** N/A. 
 
-Valid Range, Precision, and/or Tolerance: Accurate and secure data. 
+**Schedule:** 24/7 availability. 
 
-Units of Measurement: N/A. 
+**Relations with Other Inputs/Outputs:** Integrates with chat service API. 
 
-Schedule: Immediate access. 
+**Screen Format/Organization:** Chat interface. 
 
-Relations with Other Inputs/Outputs: Connects with patient database or cloud storage. 
+**Window Format/Organization:** Chat window. 
 
-Screen Format/Organization: Patient history view. 
+**Data Formats:** JSON, WebSocket (for real-time data). 
 
-Window Format/Organization: Secure access page. 
+**Command Formats:** WebSocket messages. 
 
-Data Formats: JSON, encrypted. 
+**Final Messages:** Chat session initiation or error message. 
 
-Command Formats: GET/POST requests. 
 
-Final Messages: Data retrieved or access error. 
+**Patient History Access** 
 
- 
+**Purpose Description:** Access patient history from an external database or cloud storage. 
 
-Screen Format/Organization: Map view. 
+**Input Source:** Psychologist's request. 
 
-Window Format/Organization: Map interface. 
+**Output Destination:** Patient history database. 
 
-Data Formats: JSON, GPS coordinates. 
+**Valid Range, Precision, and/or Tolerance:** Accurate and secure data. 
 
-Command Formats: GET requests. 
+**Units of Measurement:** N/A. 
 
-Final Messages: Psychologists displayed or no results. 
+**Schedule:** Immediate access. 
 
- 
+**Relations with Other Inputs/Outputs:** Connects with patient database or cloud storage. 
+
+**Screen Format/Organization:** Patient history view. 
+
+**Window Format/Organization:** Secure access page. 
+
+**Data Formats:** JSON, encrypted. 
+
+**Command Formats:** GET/POST requests. 
+
+**Final Messages:** Data retrieved or access error. 
+
 
 **Emergency Assistance**
 
-Purpose Description: Connect users with emergency services or support using external communication tools. 
+**Purpose Description:** Connect users with emergency services or support using external communication tools. 
 
-Input Source: User request for emergency assistance. 
+**Input Source:** User request for emergency assistance. 
 
-Output Destination: Emergency service contact. 
+**Output Destination:** Emergency service contact. 
 
-Valid Range, Precision, and/or Tolerance: Immediate connection. 
+**Valid Range, Precision, and/or Tolerance:** Immediate connection. 
 
-Units of Measurement: N/A. 
+**Units of Measurement:** N/A. 
 
-Schedule: 24/7 availability. 
+**Schedule:** 24/7 availability. 
 
-Relations with Other Inputs/Outputs: Interfaces with emergency contact systems. 
+**Relations with Other Inputs/Outputs:** Interfaces with emergency contact systems. 
 
-Screen Format/Organization: Emergency contact interface. 
+**Screen Format/Organization:** Emergency contact interface. 
 
-Window Format/Organization: Emergency assistance page. 
+**Window Format/Organization:** Emergency assistance page. 
 
-Data Formats: JSON, XML (for communication). 
+**Data Formats:** JSON, XML (for communication). 
 
-Command Formats: API requests. 
+**Command Formats:** API requests. 
 
-Final Messages: Emergency contact made or error message. 
+**Final Messages:** Emergency contact made or error message. 
+
+
 
 3.2. Functions 
 
-FR01: When a user needs immediate mental health assistancethe user support system must contact emergency support that must be available 24/7 incluiding phone calls. 
+**FR01:** When a user needs immediate mental health assistancethe user support system must contact emergency support that must be available 24/7 incluiding phone calls. 
 
-FR02: If a user logs in then the Mental Health Web Application shall display the user or psychologist page based on user type immediately the application must display the corresponding page immediately after the user logs in. 
+**FR02:** If a user logs in then the Mental Health Web Application shall display the user or psychologist page based on user type immediately the application must display the corresponding page immediately after the user logs in. 
 
-FR03: If a user accesses the appointments section then the Appointment Scheduling System shall display the calendar with availability of appointments in real time and the user can achedule the appoinment easily. 
+**FR03:** If a user accesses the appointments section then the Appointment Scheduling System shall display the calendar with availability of appointments in real time and the user can achedule the appoinment easily. 
 
-FR04: If a user needs real-time assistance then the communication module shall provide an online chat feature available 24/7 to connect users with available professionals the system shall provide an online chat functionality with instant response during the availability of professionals. 
+**FR04:** If a user needs real-time assistance then the communication module shall provide an online chat feature available 24/7 to connect users with available professionals the system shall provide an online chat functionality with instant response during the availability of professionals. 
 
-FR05: When the date of a scheduled appointment is approaching the appointment scheduling system must send reminders that must have the date, time and user contact information and it be sent in advance, it should include email and SMS notifications. 
+**FR05:** When the date of a scheduled appointment is approaching the appointment scheduling system must send reminders that must have the date, time and user contact information and it be sent in advance, it should include email and SMS notifications. 
 
-FR06: If a user wants to know their mental health status then the diagnostic tool shall provide mental health questionnaires with result analysis includes standard tests the system must provide mental health questionnaires with result analysis immediately. 
+**FR06:** If a user wants to know their mental health status then the diagnostic tool shall provide mental health questionnaires with result analysis includes standard tests the system must provide mental health questionnaires with result analysis immediately. 
 
-FR07: After a user completes a mental health questionnaire the recommendation engine should provide personalized recommendations  based on test results tailored to user needs the system must provide personalized recommendations based on test results immediately after the user completes the questionnaire. 
+**FR07:** After a user completes a mental health questionnaire the recommendation engine should provide personalized recommendations  based on test results tailored to user needs the system must provide personalized recommendations based on test results immediately after the user completes the questionnaire. 
 
-FR08: If a user wants to registrate then the Mental Health Web Application shall provide a registration functionality with email verification immediately the system must provide a registration functionality with email verification immediately. 
+**FR08:** If a user wants to registrate then the Mental Health Web Application shall provide a registration functionality with email verification immediately the system must provide a registration functionality with email verification immediately. 
 
-FR09: When a psychologist needs to access a patient's history the patinet management system must display patient data and consultation history that has to be accessible only by authorized psychologists, the patient's history should include notes and session records. 
+**FR09:** When a psychologist needs to access a patient's history the patinet management system must display patient data and consultation history that has to be accessible only by authorized psychologists, the patient's history should include notes and session records. 
 
-FR10: If a user searches for specific mental health content then the content management system shall categorize content by mental health type based on user interests or needs resources are easily navigable by topic. 
+**FR10:** If a user searches for specific mental health content then the content management system shall categorize content by mental health type based on user interests or needs resources are easily navigable by topic. 
 
-FR11: After a session with a psychologist the feedback system must allow users to rate psychologists after appointments include star ratings and comments users can submit ratings and reviews. 
+**FR11:** After a session with a psychologist the feedback system must allow users to rate psychologists after appointments include star ratings and comments users can submit ratings and reviews. 
 
-FR12: When a user needs reminders for daily activities the reminder system must allow users to set personalized reminders for daily activities that promote mental well-being, such as practicing mindfulness or taking breaks. The system must support setting different reminder frequencies and custom messages. 
+**FR12:** When a user needs reminders for daily activities the reminder system must allow users to set personalized reminders for daily activities that promote mental well-being, such as practicing mindfulness or taking breaks. The system must support setting different reminder frequencies and custom messages. 
 
-FR13: If a user wants to maintain a personal journal the Mental Health Web Application should provide a journaling module where users can record their thoughts and emotions daily. The system must offer weekly summaries and analysis of the user’s emotional progress based on journal entries. 
+**FR13:** If a user wants to maintain a personal journal the Mental Health Web Application should provide a journaling module where users can record their thoughts and emotions daily. The system must offer weekly summaries and analysis of the user’s emotional progress based on journal entries. 
 
-FR14: When a user receives motivational quotes the Mental Health Web Application must send daily or weekly motivational quotes to users, designed to boost their motivation and well-being. The system must allow personalization of these quotes based on the user’s profile and preferences. 
+**FR14:** When a user receives motivational quotes the Mental Health Web Application must send daily or weekly motivational quotes to users, designed to boost their motivation and well-being. The system must allow personalization of these quotes based on the user’s profile and preferences. 
+
 
 
 3.3. Usability requirements 
@@ -283,7 +275,6 @@ Efficiency: Users with varying skill levels should be able to complete tasks wit
 
 Satisfaction: 90% of users should rate their experience navigating the interface as “satisfactory” or higher on post-use surveys. 
 
- 
 
 **UR02: The appointment system should allow scheduling in fewer than 3 clicks.**
 
@@ -294,7 +285,6 @@ Efficiency: The time taken to schedule an appointment should be under 30 seconds
 Satisfaction: 95% of users should express satisfaction with the simplicity and speed of the appointment scheduling process. 
 
  
-
 **UR03: The selected colors and fonts must ensure good readability.**
 
 Efficacy: The readability score of text content must meet at least a 90% pass rate in accessibility testing tools. 
@@ -304,7 +294,6 @@ Efficiency: Users should be able to read and comprehend key information on the s
 Satisfaction: At least 95% of users should rate the readability of the interface as “easy to read” or higher in a post-use survey. 
 
  
-
 **UR04: The system must provide immediate visual feedback when performing an action.** 
 
 Efficacy: 100% of user actions should trigger immediate visual feedback within 0.1 seconds of the action being taken. 
@@ -314,7 +303,6 @@ Efficiency: Users should not experience delays in receiving visual feedback that
 Satisfaction: 90% of users should report feeling confident that their actions were registered by the system, based on the provided feedback. 
 
  
-
 **UR05: The mental health questionnaire must be accessible and understandable for all types of users.**
 
 Efficacy: At least 95% of users from diverse backgrounds (including non-native speakers and those with disabilities) should be able to complete the questionnaire without assistance. 
@@ -334,6 +322,7 @@ PR04: Page load times must not exceed 3 seconds.
 PR05: The database must process queries in less than 1 second.
  
 
+
 **3.5. Logic database requirements**
 
 LR01: Store mental health questionnaire information securely and accessibly. 
@@ -351,6 +340,7 @@ DR03: The interface must be compatible with major browsers (Chrome, Firefox, Saf
 DR04: Critical services must be available at all times with a 99.9% SLA. 
 DR05: The system must be designed to easily integrate new functionalities in the future.
  
+
  
 ## **4. Video**
 
