@@ -124,6 +124,7 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 **Final Messages:** Success or error messages. 
 
 
+
 **Registration Verification**
 
 **Purpose Description:** Send verification emails through an external email service. 
