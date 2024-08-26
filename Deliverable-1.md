@@ -11,81 +11,82 @@ The main benefits will be that anyone can access a chat where they can view the 
 
 **1.3. Product Overview**
 
-•	1.3.1. Product perspective: The system is not part of a larger one, basically, our product provides an easier way to access mental health care, unlike making an appointment, waiting for days, weeks or even months and finally meeting a doctor anywhere in your city, our software could simplify the wait to just a couple of minutes to be able to talk to a doctor in real time through an online chat.
+•	**1.3.1. Product perspective:** The system is not part of a larger one, basically, our product provides an easier way to access mental health care, unlike making an appointment, waiting for days, weeks or even months and finally meeting a doctor anywhere in your city, our software could simplify the wait to just a couple of minutes to be able to talk to a doctor in real time through an online chat.
 
-•	1.3.2. Product functions: Even though the main function of our software is online chat, WeCare will also provide multimedia resources such as music or videos that will also help in the treatment process. The user will also be able to make an appointment, as already mentioned, with a specific doctor to start a personalized consultation. The doctor will be able to see the patient's history if he has treated the patient at any time.
+•	**1.3.2. Product functions:** Even though the main function of our software is online chat, WeCare will also provide multimedia resources such as music or videos that will also help in the treatment process. The user will also be able to make an appointment, as already mentioned, with a specific doctor to start a personalized consultation. The doctor will be able to see the patient's history if he has treated the patient at any time.
 
-•	1.3.3. User characteristics: The main users of our software will be any person that has any mental health disease or that wants assistance about his emotional intelligence, basically the profile of the main user of the web application will be the same as the profile of anyone who wants a psychologist, because our goal is that the web provides the same attention but more accessible.
+•	**1.3.3. User characteristics:** The main users of our software will be any person that has any mental health disease or that wants assistance about his emotional intelligence, basically the profile of the main user of the web application will be the same as the profile of anyone who wants a psychologist, because our goal is that the web provides the same attention but more accessible.
 The second type of users are going to be the doctors, wich will be the people that will keep the web running because they are the ones that provide the assistance. For a doctor to work with us, he will have to provide a degree certification where it shows that he is able to treat a patient. The doctors don’t need to have any kind of experience, so anyone with a degree can work with us.
 
-•	1.3.4. Limitations:
+•	**1.3.4. Limitations:**
 
-a) Regulatory Policies: The application must comply with local and international regulations related to data privacy and security, such as GDPR, HIPAA, among others, since it handles sensitive mental health information.
+**a) Regulatory Policies:** The application must comply with local and international regulations related to data privacy and security, such as GDPR, HIPAA, among others, since it handles sensitive mental health information.
 
-b) Hardware Limitations: Although it is a web application, performance can be affected by the capacity of the server hardware, especially in high-concurrency situations. Scalability will depend on the infrastructure used to host the system.
+**b) Hardware Limitations:** Although it is a web application, performance can be affected by the capacity of the server hardware, especially in high-concurrency situations. Scalability will depend on the infrastructure used to host the system.
 
-c) Interfaces with other applications: Integration with external applications, such as calendars for appointment scheduling or payment services, is limited to the available APIs and restrictions imposed by these platforms.
+**c) Interfaces with other applications:** Integration with external applications, such as calendars for appointment scheduling or payment services, is limited to the available APIs and restrictions imposed by these platforms.
 
-d) Parallel Operation: The application must manage multiple users simultaneously, which can create challenges in terms of concurrency and performance. Django, being a WSGI framework, has limitations in handling large-scale asynchronous tasks.
-e) Audit Functions: Audit functions need to be implemented to track changes in data and access to user information, especially in an environment where critical health information is handled.
+**d) Parallel Operation:** The application must manage multiple users simultaneously, which can create challenges in terms of concurrency and performance. Django, being a WSGI framework, has limitations in handling large-scale asynchronous tasks.
 
-f) Control Functions: Access controls must be rigorous, ensuring that only authorized users (psychologists and patients) can access specific information. Role and permission management is critical.
+**e) Audit Functions:** Audit functions need to be implemented to track changes in data and access to user information, especially in an environment where critical health information is handled.
 
-g) Signal Handshake Protocols: Since the primary communication in the application is through online chat, implementing efficient signaling protocols is critical to maintaining fluid, real-time communication.
+**f) Control Functions:** Access controls must be rigorous, ensuring that only authorized users (psychologists and patients) can access specific information. Role and permission management is critical.
 
-h) Quality Requirements (e.g., Reliability): The application must be highly reliable, with minimal fault tolerance, as users rely on it for emotional support and medical consultations.
+**g) Signal Handshake Protocols:** Since the primary communication in the application is through online chat, implementing efficient signaling protocols is critical to maintaining fluid, real-time communication.
 
-i) Application Criticality: As this is a mental health-oriented application, any service disruption could have serious consequences for users. This calls for a focus on redundancy and disaster recovery.
+**h) Quality Requirements (e.g., Reliability):** The application must be highly reliable, with minimal fault tolerance, as users rely on it for emotional support and medical consultations.
 
-j) Security and Safety Considerations: Data security is paramount, requiring encryption both in transit and at rest. It is also essential to protect the application against common cyber attacks, such as SQL injections, Cross-Site Scripting (XSS) and Cross-Site Request Forgery (CSRF).
+**i) Application Criticality:** As this is a mental health-oriented application, any service disruption could have serious consequences for users. This calls for a focus on redundancy and disaster recovery.
 
-k) Physical/Mental Considerations: The interface must be accessible and easy to use, considering users with physical or mental disabilities, following the web accessibility guidelines (WCAG). 
+**j) Security and Safety Considerations:** Data security is paramount, requiring encryption both in transit and at rest. It is also essential to protect the application against common cyber attacks, such as SQL injections, Cross-Site Scripting (XSS) and Cross-Site Request Forgery (CSRF).
+
+**k) Physical/Mental Considerations:** The interface must be accessible and easy to use, considering users with physical or mental disabilities, following the web accessibility guidelines (WCAG). 
 
 **1.4. Definitions**
 
-•	API (Application Programming Interface): A set of functions and procedures that allow the creation of applications that access the features or data of an operating system, application or other service.
+**•	API (Application Programming Interface):** A set of functions and procedures that allow the creation of applications that access the features or data of an operating system, application or other service.
 
-•	CRUD (Create, Read, Update, Delete): Set of basic operations for manipulating data in databases.
+**•	CRUD (Create, Read, Update, Delete):** Set of basic operations for manipulating data in databases.
 
-•	Django: Web development framework in Python that allows the rapid creation of web applications with a robust and scalable structure.
+**•	Django:** Web development framework in Python that allows the rapid creation of web applications with a robust and scalable structure.
 
-•	Frontend: Part of a web application that interacts directly with the user, usually through a browser.
+**•	Frontend:** Part of a web application that interacts directly with the user, usually through a browser.
 
-•	HTTP (Hypertext Transfer Protocol): Protocol used for data transfer on the web.
+**•	HTTP (Hypertext Transfer Protocol):** Protocol used for data transfer on the web.
 
-•	JSON (JavaScript Object Notation): Lightweight data exchange format, easy for humans to read and write, and easy for machines to parse and generate.
+**•	JSON (JavaScript Object Notation):** Lightweight data exchange format, easy for humans to read and write, and easy for machines to parse and generate.
  
-•	MySQL: Open source relational database management system.
+**•	MySQL:** Open source relational database management system.
 
-•	Python: Interpreted and high-level programming language widely used for web application development, data analysis, automation, among others.
+**•	Python:** Interpreted and high-level programming language widely used for web application development, data analysis, automation, among others.
 
-•	SRS (Software Requirements Specification): Document that completely describes the behavior of a system or software to be developed.
+**•	SRS (Software Requirements Specification):** Document that completely describes the behavior of a system or software to be developed.
 
-•	UI/UX (User Interface/User Experience): User interface (UI) and user experience (UX) refer to the design and interaction of users with software.
+**•	UI/UX (User Interface/User Experience):** User interface (UI) and user experience (UX) refer to the design and interaction of users with software.
 
-•	We Care: Name of the project in development that refers to a mental health support platform that connects users with mental health professionals.
+**•	We Care:** Name of the project in development that refers to a mental health support platform that connects users with mental health professionals.
 
  
 ## **2. References**
 
 The We Care Software Requirements Specification (SRS) document includes the following supporting and reference information:
 
-a) Sample Input/Output Formats:
+**a) Sample Input/Output Formats:**
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9893732/
 This analysis compares the costs of traditional versus digital therapies, highlighting that digital interventions can greatly reduce costs, as well as improve accessibility and treatment adherence. 
 https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-022-13943-x
 This study presents the results of a mental health questionnaire administered to university students, showing that 30% reported symptoms of depression, while 20% experienced severe anxiety. These results underscore the need for early and personalized interventions.
 
-b) Supporting or background information:
-Increased demand for mental health services: According to the World Health Organization (WHO), the COVID-19 pandemic is estimated to have resulted in a 25% increase in the prevalence of anxiety and depression worldwide in 2020 and 2021. This increase has overwhelmed traditional mental health services, creating an urgent need for alternative and accessible solutions.
+**b) Supporting or background information:**
+**Increased demand for mental health services:** According to the World Health Organization (WHO), the COVID-19 pandemic is estimated to have resulted in a 25% increase in the prevalence of anxiety and depression worldwide in 2020 and 2021. This increase has overwhelmed traditional mental health services, creating an urgent need for alternative and accessible solutions.
 https://www.who.int/news/item/02-03-2022-covid-19-pandemic-triggers-25-increase-in-prevalence-of-anxiety-and-depression-worldwide
 
-Inequality in access to care: A study by the National Institute of Mental Health (NIMH) in 2022 revealed that in the United States, approximately 46% of adults with mental disorders did not receive treatment in the past year. This figure is even higher in rural regions and in countries with fewer resources, where access to mental health services is limited.
+**Inequality in access to care:** A study by the National Institute of Mental Health (NIMH) in 2022 revealed that in the United States, approximately 46% of adults with mental disorders did not receive treatment in the past year. This figure is even higher in rural regions and in countries with fewer resources, where access to mental health services is limited.
  https://www.nimh.nih.gov/health/statistics/mental-illness
 
-Effectiveness of Telepsychology: Several studies have shown that online therapy is as effective as in-person therapy for treating a wide range of mental disorders, including depression, anxiety, and post-traumatic stress disorder.
+**Effectiveness of Telepsychology:** Several studies have shown that online therapy is as effective as in-person therapy for treating a wide range of mental disorders, including depression, anxiety, and post-traumatic stress disorder.
 
-c) Description of the Problems to be Solved:
+**c) Description of the Problems to be Solved:**
 We Care is developed in response to current problems in access and provision of mental health services:
 Limited access to professional therapy: With the increase in demand for mental health services, many people face long wait times to get an appointment with a professional, especially in rural or underserved areas.
 Impact of social isolation: During and after the COVID-19 pandemic, a significant increase in anxiety, depression and other mental health problems has been observed due to social isolation and economic uncertainty. We Care aims to address these problems by providing quick access to emotional support resources and professional advice.
