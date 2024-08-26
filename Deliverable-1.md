@@ -93,8 +93,6 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 ## **3. Specific requirements**
 
-
-
 **3.1. External interfaces**
 
 **User Login**
@@ -123,7 +121,7 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 **Final Messages:** Success or error messages. 
 
-
+---
 
 **Registration Verification**
 
@@ -151,7 +149,8 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 **Final Messages:** Verification email sent or error message. 
 
- 
+---
+
 **Real-Time Assistance** 
 
 **Purpose Description:** Provide real-time chat support using an external chat service. 
@@ -178,6 +177,7 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 **Final Messages:** Chat session initiation or error message. 
 
+---
 
 **Patient History Access** 
 
@@ -205,6 +205,7 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 **Final Messages:** Data retrieved or access error. 
 
+---
 
 **Emergency Assistance**
 
@@ -232,9 +233,11 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 **Final Messages:** Emergency contact made or error message. 
 
+---
 
 
-3.2. Functions 
+**3.2. Functions**
+
 
 **FR01:** When a user needs immediate mental health assistancethe user support system must contact emergency support that must be available 24/7 incluiding phone calls. 
 
@@ -264,9 +267,11 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 **FR14:** When a user receives motivational quotes the Mental Health Web Application must send daily or weekly motivational quotes to users, designed to boost their motivation and well-being. The system must allow personalization of these quotes based on the user’s profile and preferences. 
 
+---
 
 
-3.3. Usability requirements 
+**3.3. Usability requirements** 
+
 
 **UR01: The interface must be easy to navigate for users of different skill levels.**
 
@@ -275,6 +280,7 @@ Efficacy: At least 95% of users, regardless of their technical skill level, shou
 Efficiency: Users with varying skill levels should be able to complete tasks within an average time of 2 minutes. 
 
 Satisfaction: 90% of users should rate their experience navigating the interface as “satisfactory” or higher on post-use surveys. 
+
 
 
 **UR02: The appointment system should allow scheduling in fewer than 3 clicks.**
@@ -286,6 +292,7 @@ Efficiency: The time taken to schedule an appointment should be under 30 seconds
 Satisfaction: 95% of users should express satisfaction with the simplicity and speed of the appointment scheduling process. 
 
  
+
 **UR03: The selected colors and fonts must ensure good readability.**
 
 Efficacy: The readability score of text content must meet at least a 90% pass rate in accessibility testing tools. 
@@ -295,6 +302,7 @@ Efficiency: Users should be able to read and comprehend key information on the s
 Satisfaction: At least 95% of users should rate the readability of the interface as “easy to read” or higher in a post-use survey. 
 
  
+
 **UR04: The system must provide immediate visual feedback when performing an action.** 
 
 Efficacy: 100% of user actions should trigger immediate visual feedback within 0.1 seconds of the action being taken. 
@@ -304,6 +312,7 @@ Efficiency: Users should not experience delays in receiving visual feedback that
 Satisfaction: 90% of users should report feeling confident that their actions were registered by the system, based on the provided feedback. 
 
  
+
 **UR05: The mental health questionnaire must be accessible and understandable for all types of users.**
 
 Efficacy: At least 95% of users from diverse backgrounds (including non-native speakers and those with disabilities) should be able to complete the questionnaire without assistance. 
@@ -312,34 +321,50 @@ Efficiency: The average time to complete the questionnaire should be less than 5
 
 Satisfaction: At least 90% of users should find the questionnaire “clear and easy to understand” based on post-use feedback. 
 
- 
+---
+
 
 **3.4. Performance requirements** 
 
-PR01: The system must support up to 1,000 simultaneous users. 
-PR02: Appointments must be confirmable in less than 2 seconds. 
-PR03: The system must handle up to 1,000 appointment records monthly. 
-PR04: Page load times must not exceed 3 seconds. 
-PR05: The database must process queries in less than 1 second.
+**PR01:** The system must support up to 1,000 simultaneous users. 
+
+**PR02:** Appointments must be confirmable in less than 2 seconds. 
+
+**PR03:** The system must handle up to 1,000 appointment records monthly. 
+
+**PR04:** Page load times must not exceed 3 seconds. 
+
+**PR05: The database must process queries in less than 1 second.**
  
+---
 
 
 **3.5. Logic database requirements**
 
-LR01: Store mental health questionnaire information securely and accessibly. 
-LR02: Maintain a history of user appointments for a minimum period of 2 years. 
-LR03: Provide restricted access to patient records only to authorized psychologists. 
-LR04: Implement integrity constraints to prevent duplicate entries. 
-LR05: Manage service subscriptions with the ability to update in real-time. 
+**LR01:** Store mental health questionnaire information securely and accessibly. 
+
+**LR02:** Maintain a history of user appointments for a minimum period of 2 years.
+ 
+**LR03:** Provide restricted access to patient records only to authorized psychologists.
+ 
+**LR04:** Implement integrity constraints to prevent duplicate entries. 
+
+**LR05:** Manage service subscriptions with the ability to update in real-time. 
+
+---
 
 
-**3.6. Design restrictions **
+**3.6. Design restrictions**
 
-DR01: The system must comply with web accessibility standards (WCAG 2.1). 
-DR02: Data must be stored on servers within the GDPR jurisdiction. 
-DR03: The interface must be compatible with major browsers (Chrome, Firefox, Safari). 
-DR04: Critical services must be available at all times with a 99.9% SLA. 
-DR05: The system must be designed to easily integrate new functionalities in the future.
+**DR01:** The system must comply with web accessibility standards (WCAG 2.1). 
+
+**DR02:** Data must be stored on servers within the GDPR jurisdiction. 
+
+**DR03:** The interface must be compatible with major browsers (Chrome, Firefox, Safari).
+ 
+**DR04:** Critical services must be available at all times with a 99.9% SLA. 
+
+**DR05:** The system must be designed to easily integrate new functionalities in the future.
  
 
  
