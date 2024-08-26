@@ -94,13 +94,11 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 ## **3. Specific requirements**
 
 **3.1. External interfaces**
-User Login 
 
-Purpose Description: Authenticate users through external authentication providers or internal authentication mechanisms. 
-
-Input Source: User credentials. 
-
-Output Destination: Authentication status. 
+**User Login**
+**Purpose Description:** Authenticate users through external authentication providers or internal authentication mechanisms. 
+**Input Source:** User credentials. 
+**Output Destination:** Authentication status. 
 
 Valid Range, Precision, and/or Tolerance: Correct credentials. 
 
