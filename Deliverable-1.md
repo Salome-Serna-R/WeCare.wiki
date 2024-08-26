@@ -77,20 +77,31 @@ The second type of users are going to be the doctors, wich will be the people th
 
 The We Care Software Requirements Specification (SRS) document includes the following supporting and reference information:
 
+
 **a) Sample Input/Output Formats:**
+```bash
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9893732/
+```
 This analysis compares the costs of traditional versus digital therapies, highlighting that digital interventions can greatly reduce costs, as well as improve accessibility and treatment adherence. 
+```bash
 https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-022-13943-x
+```
 This study presents the results of a mental health questionnaire administered to university students, showing that 30% reported symptoms of depression, while 20% experienced severe anxiety. These results underscore the need for early and personalized interventions.
+
 
 **b) Supporting or background information:**
 **Increased demand for mental health services:** According to the World Health Organization (WHO), the COVID-19 pandemic is estimated to have resulted in a 25% increase in the prevalence of anxiety and depression worldwide in 2020 and 2021. This increase has overwhelmed traditional mental health services, creating an urgent need for alternative and accessible solutions.
+```bash
 https://www.who.int/news/item/02-03-2022-covid-19-pandemic-triggers-25-increase-in-prevalence-of-anxiety-and-depression-worldwide
+```
 
 **Inequality in access to care:** A study by the National Institute of Mental Health (NIMH) in 2022 revealed that in the United States, approximately 46% of adults with mental disorders did not receive treatment in the past year. This figure is even higher in rural regions and in countries with fewer resources, where access to mental health services is limited.
- https://www.nimh.nih.gov/health/statistics/mental-illness
+```bash
+https://www.nimh.nih.gov/health/statistics/mental-illness
+```
 
 **Effectiveness of Telepsychology:** Several studies have shown that online therapy is as effective as in-person therapy for treating a wide range of mental disorders, including depression, anxiety, and post-traumatic stress disorder.
+
 
 **c) Description of the Problems to be Solved:**
 We Care is developed in response to current problems in access and provision of mental health services:
@@ -376,8 +387,9 @@ Satisfaction: At least 90% of users should find the questionnaire “clear and e
 
  
 ## **4. Video**
-
+```bash
 https://youtu.be/2hAnuqBq5U4
+```
 
 
 
