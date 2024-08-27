@@ -105,7 +105,8 @@ https://www.nimh.nih.gov/health/statistics/mental-illness
 **Effectiveness of Telepsychology:** Several studies have shown that online therapy is as effective as in-person therapy for treating a wide range of mental disorders, including depression, anxiety, and post-traumatic stress disorder.
 
 
-**c) We Care is designed to address specific issues related to the access and management of mental health services within EAFIT University:
+**c) Problems to be solved:** 
+We Care is designed to address specific issues related to the access and management of mental health services within EAFIT University:
 
 Limited Access to Professional Therapy: As demand for mental health services increases, many students face long wait times to secure appointments with university professionals. This can be particularly challenging during peak times in the academic calendar. We Care aims to streamline and automate the appointment scheduling process, making it easier and faster for students to access the mental health support they need.
 
