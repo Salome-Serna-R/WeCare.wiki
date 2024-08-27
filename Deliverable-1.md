@@ -269,7 +269,7 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 **FR08:** After a user completes a mental health questionnaire the recommendation engine should provide personalized recommendations  based on test results tailored to user needs the system must provide personalized recommendations based on test results immediately after the user completes the questionnaire. 
 
-**FR07:** If a user wants to registrate then the Mental Health Web Application shall provide a registration functionality with email verification immediately the system must provide a registration functionality with email verification immediately. 
+**FR07:** If a user wants to registrate then the Mental Health Web Application shall provide a registration functionality with a confirmation into the webpage that shows that it has been completed succesfully. 
 
 **FR08:** When a psychologist needs to access a patient's history the patinet management system must display patient data and consultation history that has to be accessible only by authorized psychologists, the patient's history should include notes and session records. 
 
