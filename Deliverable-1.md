@@ -282,6 +282,8 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 **FR13:** When a user receives motivational quotes the Mental Health Web Application must send daily or weekly motivational quotes to users, designed to boost their motivation and well-being. The system must allow personalization of these quotes based on the user’s profile and preferences. 
 
 **FR14:** If a user wants to access the online chat, appointment system, or questionnaires, then the Mental Health Web Application shall provide a login functionality that allows the user to log in and connect to these services.
+
+
 ---
 
 
