@@ -2,25 +2,24 @@ Deliverable 1
 ## **1.   Introduction**
 **1.1.   Purpose**
 
-The purpose of the We Care software is to provide a comprehensive mental health support platform that connects users with certified professionals, offering tools such as diagnostic questionnaires, personalized recommendations, and multimedia resources for emotional support. This project is developed in response to the growing need for fast and effective access to mental health services in a safe and easy-to-use environment, focusing on making the process more intuitive and accessible, with online doctors that simplify the appointment process and reduce the time needed to obtain care.
+The purpose of We Care is to provide an accessible and effective resource for students at EAFIT University who are seeking mental health support. The application aims to enhance the well-being of students by facilitating the scheduling of appointments with mental health professionals, offering valuable information, and sharing tips to help students manage their mental health more efficiently. We Care focuses on creating a supportive environment within the university community, specifically addressing the needs and challenges of EAFIT students.
 
 ---
 
 **1.2.   Scope**
 
-Our project is called WeCare, this web application will provide an online chat where anyone who needs assistance can enter and speak with a doctor who is available at the time who can provide the patient with treatment based on the problem.
-The main benefits will be that anyone can access a chat where they can view the psychologists who are online and be able to establish a conversation with them in search of professional help, also if they are looking for more personalized advice they can schedule an appointment with a personalized doctor, in this way it is easier for users to access mental health assistance and in this way, obtain the help that the patient needs in an appropriate time. Our main goal is to make mental health support as simple and intuitive as possible for anyone to access, which can reduce the number of people affected by this type of problems that have been increasing in society either due to lack of access to services or misinformation.
-
+The scope of We Care has a well-established limit, which is for the exclusive use of EAFIT University students. The application must provide the best possible service for this population; thus, the scope of WE Care also includes the correct operation and maintenance of the application so that it is a well-established app with a high flow of users.
 ---
 
 **1.3. Product Overview**
 
-•	**1.3.1. Product perspective:** The system is not part of a larger one, basically, our product provides an easier way to access mental health care, unlike making an appointment, waiting for days, weeks or even months and finally meeting a doctor anywhere in your city, our software could simplify the wait to just a couple of minutes to be able to talk to a doctor in real time through an online chat.
+•	**1.3.1. Product perspective:** We Care is a specialized platform that integrates with EAFIT University's mental health services. Unlike other online mental health services, We Care is specifically designed for the university community, adapting to their schedules, needs, and culture.
 
 •	**1.3.2. Product functions:** Even though the main function of our software is online chat, WeCare will also provide multimedia resources such as music or videos that will also help in the treatment process. The user will also be able to make an appointment, as already mentioned, with a specific doctor to start a personalized consultation. The doctor will be able to see the patient's history if he has treated the patient at any time.
 
-•	**1.3.3. User characteristics:** The main users of our software will be any person that has any mental health disease or that wants assistance about his emotional intelligence, basically the profile of the main user of the web application will be the same as the profile of anyone who wants a psychologist, because our goal is that the web provides the same attention but more accessible.
-The second type of users are going to be the doctors, wich will be the people that will keep the web running because they are the ones that provide the assistance. For a doctor to work with us, he will have to provide a degree certification where it shows that he is able to treat a patient. The doctors don’t need to have any kind of experience, so anyone with a degree can work with us.
+•	**1.3.3. User characteristics:** The users should be one of these ones:
+* EAFIT students: Mainly undergraduate students seeking mental health support.
+* Academic and administrative staff: Potential future users who could benefit from the application's support and resources.
 
 •	**1.3.4. Limitations:**
 
