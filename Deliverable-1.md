@@ -289,51 +289,51 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 **UR01: The interface must be easy to navigate for users of different skill levels.**
 
-Efficacy: At least 95% of users, regardless of their technical skill level, should be able to complete a designated task (e.g., booking an appointment) without external help. 
+**Efficacy:** At least 95% of users, regardless of their technical skill level, should be able to complete a designated task (e.g., booking an appointment) without external help. 
 
-Efficiency: Users with varying skill levels should be able to complete tasks within an average time of 2 minutes. 
+**Efficiency:** Users with varying skill levels should be able to complete tasks within an average time of 2 minutes. 
 
-Satisfaction: 90% of users should rate their experience navigating the interface as “satisfactory” or higher on post-use surveys. 
+**Satisfaction:** 90% of users should rate their experience navigating the interface as “satisfactory” or higher on post-use surveys. 
 
 
 
 **UR02: The appointment system should allow scheduling in fewer than 3 clicks.**
 
-Efficacy: 100% of users should be able to successfully schedule an appointment with no more than 3 clicks. 
+**Efficacy:** 100% of users should be able to successfully schedule an appointment with no more than 3 clicks. 
 
-Efficiency: The time taken to schedule an appointment should be under 30 seconds for all users. 
+**Efficiency:** The time taken to schedule an appointment should be under 30 seconds for all users. 
 
-Satisfaction: 95% of users should express satisfaction with the simplicity and speed of the appointment scheduling process. 
+**Satisfaction:** 95% of users should express satisfaction with the simplicity and speed of the appointment scheduling process. 
 
  
 
 **UR03: The selected colors and fonts must ensure good readability.**
 
-Efficacy: The readability score of text content must meet at least a 90% pass rate in accessibility testing tools. 
+**Efficacy:** The readability score of text content must meet at least a 90% pass rate in accessibility testing tools. 
 
-Efficiency: Users should be able to read and comprehend key information on the screen within 5 seconds on average. 
+**Efficiency:** Users should be able to read and comprehend key information on the screen within 5 seconds on average. 
 
-Satisfaction: At least 95% of users should rate the readability of the interface as “easy to read” or higher in a post-use survey. 
+**Satisfaction:** At least 95% of users should rate the readability of the interface as “easy to read” or higher in a post-use survey. 
 
  
 
 **UR04: The system must provide immediate visual feedback when performing an action.** 
 
-Efficacy: 100% of user actions should trigger immediate visual feedback within 0.1 seconds of the action being taken. 
+**Efficacy:** 100% of user actions should trigger immediate visual feedback within 0.1 seconds of the action being taken. 
 
-Efficiency: Users should not experience delays in receiving visual feedback that exceed 0.5 seconds for any action. 
+**Efficiency:** Users should not experience delays in receiving visual feedback that exceed 0.5 seconds for any action. 
 
-Satisfaction: 90% of users should report feeling confident that their actions were registered by the system, based on the provided feedback. 
+**Satisfaction:** 90% of users should report feeling confident that their actions were registered by the system, based on the provided feedback. 
 
  
 
 **UR05: The mental health questionnaire must be accessible and understandable for all types of users.**
 
-Efficacy: At least 95% of users from diverse backgrounds (including non-native speakers and those with disabilities) should be able to complete the questionnaire without assistance. 
+**Efficacy:** At least 95% of users from diverse backgrounds (including non-native speakers and those with disabilities) should be able to complete the questionnaire without assistance. 
 
-Efficiency: The average time to complete the questionnaire should be less than 5 minutes for all user demographics. 
+**Efficiency:** The average time to complete the questionnaire should be less than 5 minutes for all user demographics. 
 
-Satisfaction: At least 90% of users should find the questionnaire “clear and easy to understand” based on post-use feedback. 
+**Satisfaction:** At least 90% of users should find the questionnaire “clear and easy to understand” based on post-use feedback. 
 
 ---
 
