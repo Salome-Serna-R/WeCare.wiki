@@ -220,3 +220,8 @@ This week I will correct some requirements and organice our homeworks for the ne
 
 The obstacke I see is the requirements, I feel that is something that we should have very clear now but with the corrections made the last week we have to check it again so I feel that is something that could delay us a little.
 
+
+# Weekly 6: 28-08-2024
+
+
+
