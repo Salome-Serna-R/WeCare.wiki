@@ -261,7 +261,7 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 **FR02:** If a user logs in then the Mental Health Web Application shall display the user or psychologist page based on user type immediately the application must display the corresponding page immediately after the user logs in. 
 
-**FR03:** If a user accesses the appointments section then the Appointment Scheduling System shall display the calendar with availability of appointments in real time and the user can achedule the appoinment easily. 
+**FR03:** If a user accesses the appointments section then the Appointment Scheduling System shall display the calendar with availability of appointments in real time and the user can schedule the appoinment easily. 
 
 **FR04:** If a user needs real-time assistance then the communication module shall provide an online chat feature available 24/7 to connect users with available professionals the system shall provide an online chat functionality with instant response during the availability of professionals. 
 
