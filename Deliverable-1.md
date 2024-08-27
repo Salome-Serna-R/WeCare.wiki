@@ -6,9 +6,12 @@ The purpose of We Care is to provide an accessible and effective resource for st
 
 ---
 
+
 **1.2.   Scope**
 
 The scope of We Care has a well-established limit, which is for the exclusive use of EAFIT University students. The application must provide the best possible service for this population; thus, the scope of WE Care also includes the correct operation and maintenance of the application so that it is a well-established app with a high flow of users.
+
+
 ---
 
 **1.3. Product Overview**
