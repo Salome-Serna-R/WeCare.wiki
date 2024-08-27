@@ -263,7 +263,7 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 **FR03:** If a user needs real-time assistance then the communication module shall provide an online chat feature available 24/7 to connect users with available professionals the system shall provide an online chat functionality with instant response during the availability of professionals. 
 
-**FR04:** When the date of a scheduled appointment is approaching the appointment scheduling system must send reminders that must have the date, time and user contact information and it be sent in advance, it should include email and SMS notifications. 
+**FR04:** When the date of a scheduled appointment is approaching the appointment scheduling system must send reminders that must have the date, time and user contact information and it be sent in advance, it should include email or SMS notifications. 
 
 **FR05:** If a user wants to know their mental health status then the diagnostic tool shall provide mental health questionnaires with result analysis includes standard tests the system must provide mental health questionnaires with result analysis immediately. 
 
