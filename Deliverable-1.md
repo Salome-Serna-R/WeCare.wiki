@@ -265,23 +265,23 @@ Lack of personalization in treatment: Traditional methods of mental health suppo
 
 **FR04:** When the date of a scheduled appointment is approaching the appointment scheduling system must send reminders that must have the date, time and user contact information and it be sent in advance, it should include email and SMS notifications. 
 
-**FR06:** If a user wants to know their mental health status then the diagnostic tool shall provide mental health questionnaires with result analysis includes standard tests the system must provide mental health questionnaires with result analysis immediately. 
+**FR05:** If a user wants to know their mental health status then the diagnostic tool shall provide mental health questionnaires with result analysis includes standard tests the system must provide mental health questionnaires with result analysis immediately. 
 
-**FR08:** After a user completes a mental health questionnaire the recommendation engine should provide personalized recommendations  based on test results tailored to user needs the system must provide personalized recommendations based on test results immediately after the user completes the questionnaire. 
+**FR06:** After a user completes a mental health questionnaire the recommendation engine should provide personalized recommendations  based on test results tailored to user needs the system must provide personalized recommendations based on test results immediately after the user completes the questionnaire. 
 
 **FR07:** If a user wants to registrate then the Mental Health Web Application shall provide a registration functionality with a confirmation into the webpage that shows that it has been completed succesfully. 
 
 **FR08:** When a psychologist needs to access a patient's history the patinet management system must display patient data and consultation history that has to be accessible only by authorized psychologists, the patient's history should include notes and session records. 
 
-**FR10:** After a session with a psychologist the feedback system must allow users to rate psychologists after appointments include star ratings and comments users can submit ratings and reviews. 
+**FR09:** After a session with a psychologist the feedback system must allow users to rate psychologists after appointments include star ratings and comments users can submit ratings and reviews. 
 
-**FR11:** When a user needs reminders for daily activities the reminder system must allow users to set personalized reminders for daily activities that promote mental well-being, such as practicing mindfulness or taking breaks. The system must support setting different reminder frequencies and custom messages. 
+**FR10:** When a user needs reminders for daily activities the reminder system must allow users to set personalized reminders for daily activities that promote mental well-being, such as practicing mindfulness or taking breaks. The system must support setting different reminder frequencies and custom messages. 
 
-**FR12:** If a user wants to maintain a personal journal the Mental Health Web Application should provide a journaling module where users can record their thoughts and emotions daily. The system must offer weekly summaries and analysis of the user’s emotional progress based on journal entries. 
+**FR11:** If a user wants to maintain a personal journal the Mental Health Web Application should provide a journaling module where users can record their thoughts and emotions daily. The system must offer weekly summaries and analysis of the user’s emotional progress based on journal entries. 
 
-**FR13:** When a user receives motivational quotes the Mental Health Web Application must send daily or weekly motivational quotes to users, designed to boost their motivation and well-being. The system must allow personalization of these quotes based on the user’s profile and preferences. 
+**FR12:** When a user receives motivational quotes the Mental Health Web Application must send daily or weekly motivational quotes to users, designed to boost their motivation and well-being. The system must allow personalization of these quotes based on the user’s profile and preferences. 
 
-**FR14:** If a user wants to access the online chat, appointment system, or questionnaires, then the Mental Health Web Application shall provide a login functionality that allows the user to log in and connect to these services.
+**FR13:** If a user wants to access the online chat, appointment system, or questionnaires, then the Mental Health Web Application shall provide a login functionality that allows the user to log in and connect to these services.
 
 
 ---
