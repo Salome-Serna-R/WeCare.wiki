@@ -102,11 +102,15 @@ https://www.nimh.nih.gov/health/statistics/mental-illness
 **Effectiveness of Telepsychology:** Several studies have shown that online therapy is as effective as in-person therapy for treating a wide range of mental disorders, including depression, anxiety, and post-traumatic stress disorder.
 
 
-**c) Description of the Problems to be Solved:**
-We Care is developed in response to current problems in access and provision of mental health services:
-Limited access to professional therapy: With the increase in demand for mental health services, many people face long wait times to get an appointment with a professional, especially in rural or underserved areas.
-Impact of social isolation: During and after the COVID-19 pandemic, a significant increase in anxiety, depression and other mental health problems has been observed due to social isolation and economic uncertainty. We Care aims to address these problems by providing quick access to emotional support resources and professional advice.
-Lack of personalization in treatment: Traditional methods of mental health support often do not offer personalized solutions. We Care uses questionnaires and personalized recommendations based on data to provide more specific and relevant support for each user.
+**c) We Care is designed to address specific issues related to the access and management of mental health services within EAFIT University:
+
+Limited Access to Professional Therapy: As demand for mental health services increases, many students face long wait times to secure appointments with university professionals. This can be particularly challenging during peak times in the academic calendar. We Care aims to streamline and automate the appointment scheduling process, making it easier and faster for students to access the mental health support they need.
+
+Impact of Social Isolation and Academic Pressure: The stress of academic life, combined with the lingering effects of social isolation post-COVID-19, has led to a significant increase in anxiety, depression, and other mental health issues among students. We Care provides immediate access to emotional support resources and professional guidance, helping students cope with these challenges effectively.
+
+Lack of Personalization in Support: Traditional mental health support methods often lack personalized solutions or content tailored to individual needs. We Care leverages a media library and personalized content, offering resources that address specific mental health issues such as anxiety, depression, and stress. By providing tailored recommendations and resources, the application ensures that each student receives relevant and targeted support.
+
+This revised focus on EAFIT University allows We Care to provide specialized, efficient, and accessible mental health support, directly addressing the unique challenges faced by its student community.
 
 ## **3. Specific requirements**
 
