@@ -272,13 +272,13 @@ This revised focus on EAFIT University allows We Care to provide specialized, ef
 
 **FR04:** When the date of a scheduled appointment is approaching the appointment scheduling system must send reminders that must have the date, time and user contact information and it be sent in advance, it should include email or SMS notifications. 
 
-**FR05:** If a user wants to know their mental health status then the diagnostic tool shall provide mental health questionnaires with result analysis includes standard tests the system must provide mental health questionnaires with result analysis immediately. 
+**FR05:** The mental health application should provide the user with the ability to make the mental health questionnaires and it must display the analysis result.
 
-**FR06:** After a user completes a mental health questionnaire the recommendation engine should provide personalized recommendations  based on test results tailored to user needs the system must provide personalized recommendations based on test results immediately after the user completes the questionnaire. 
+**FR06:** After the mental health questionnaire has been completed the mental health application shall display a personalized recomendation based on the mental health questionnaire.
 
-**FR07:** If a user wants to registrate then the Mental Health Web Application shall provide a registration functionality with a confirmation into the webpage that shows that it has been completed succesfully. 
+**FR07:** The mental health application shall provide the user with the ability to register and must display a confirmation into the page that whows that it was made succesfully.
 
-**FR08:** When a psychologist needs to access a patient's history the patinet management system must display patient data and consultation history that has to be accessible only by authorized psychologists, the patient's history should include notes and session records. 
+**FR08:** If the user is logged the mental health application shall provide the psychologist with the ability to access the patien's history that shall contain notes and sesions records.
 
 **FR09:** After a session with a psychologist the feedback system must allow users to rate psychologists after appointments include star ratings and comments users can submit ratings and reviews. 
 
