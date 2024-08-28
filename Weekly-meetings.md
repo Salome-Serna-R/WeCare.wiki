@@ -199,7 +199,7 @@ Last week I finished completing the requirement that consisted in the creation o
 
 2. What are you going to do this week?
 
-This week I will continue working on the online chat in addition to seeing other important requirements.
+This week I will continue to work on the online chat in addition to looking at other important requirements. Also start thinking about sprint 2.
 
 3. Are there any obstacles in the way?
 
@@ -222,6 +222,20 @@ The obstacke I see is the requirements, I feel that is something that we should 
 
 
 # Weekly 6: 28-08-2024
+
+**Jhon Fredy Alzate Duque**
+
+1. What did you do last week?
+
+Last week what I did was the organization of sprint 2, functional organization, but not before redirecting the project to something more achievable and that differentiates us from the rest.
+
+2. What are you going to do this week?
+
+This week I will continue working on redirecting the project to a more customized web application that differentiates itself from the others out there. I will also work on correcting the requirements so we can continue with the planning of sprint 2.
+
+3. Are there any obstacles in the way?
+
+I think we have made more and more progress as a team, delivering everything on time and on schedule, so we have no problems when it comes to work.
 
 
 
