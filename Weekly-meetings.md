@@ -185,7 +185,7 @@ Last week I finished my requierment, that consisted in the form for the appointm
 
 2. What are you going to do this week?
 
-This week I am going to start looking a guide of how to do the registration and the login for the page.
+This week I will start looking on how to do the apppointments systems, with reminders and with a calendar.
 
 3. Are there any obstacles in the way?
 
@@ -237,5 +237,17 @@ This week I will continue working on redirecting the project to a more customize
 
 I think we have made more and more progress as a team, delivering everything on time and on schedule, so we have no problems when it comes to work.
 
+**Nicolas Ruiz Urrea**
 
+1. What did you do last week?
+
+Last week I looked into some videos on how to do a form and more information on how to do the imrovements of the appointment system.
+
+2. What are you going to do this week?
+
+This week I will help the team to organize the requirements of the sprint 1 to start developing the sprint 2 requirements.
+
+3. Are there any obstacles in the way?
+
+We need to correct the sprint 1 requirements because we were miss understanding the way it was meant to be done.
 
