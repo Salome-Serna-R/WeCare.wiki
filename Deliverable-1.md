@@ -276,7 +276,7 @@ This revised focus on EAFIT University allows We Care to provide specialized, ef
 
 **FR06:** After the mental health questionnaire has been completed the mental health application shall display a personalized recomendation based on the mental health questionnaire.
 
-**FR07:** The mental health application shall provide the user with the ability to register and must display a confirmation into the page that whows that it was made succesfully.
+**FR07:** The mental health application shall provide the user with the ability to register and must display a confirmation into the page that shows that it was made succesfully.
 
 **FR08:** If the user is logged the mental health application shall provide the psychologist with the ability to access the patien's history that shall contain notes and sesions records.
 
