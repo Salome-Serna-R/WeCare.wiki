@@ -278,15 +278,15 @@ This revised focus on EAFIT University allows We Care to provide specialized, ef
 
 **FR07:** The WeCare application shall provide the eafit students with the ability to register and display a confirmation message immediately.
 
-**FR08:** If the user is logged the mental health application shall provide the psychologist with the ability to access the patien's history.
+**FR08:** If the user is logged, the mental health application shall provide the psychologist with the ability to access the patien's history.
 
-**FR09:** After a session with a psychologist the feedback system must allow users to rate psychologists after appointments include star ratings and comments users can submit ratings and reviews. 
+**FR09:** After a session with a psychologist the mental health application could provide the patient with the ability to rate psychologists.
 
-**FR10:** When a user needs reminders for daily activities the reminder system must allow users to set personalized reminders for daily activities that promote mental well-being, such as practicing mindfulness or taking breaks. The system must support setting different reminder frequencies and custom messages. 
+**FR10:** The mental health application must probvide the student with the ability to create personalized reminders for daily activities that promote mental well-being.
 
-**FR11:** If a user wants to maintain a personal journal the Mental Health Web Application should provide a journaling module where users can record their thoughts and emotions daily. The system must offer weekly summaries and analysis of the user’s emotional progress based on journal entries. 
+**FR11:** The Mental Health Web Application shall provide a journaling module where students can record their thoughts and emotions daily. 
 
-**FR12:** When a user receives motivational quotes the Mental Health Web Application must send daily or weekly motivational quotes to users, designed to boost their motivation and well-being. The system must allow personalization of these quotes based on the user’s profile and preferences. 
+**FR12:**The Mental Health Web Application must send daily or weekly motivational quotes to patients.
 
 **FR13:** The Mental Health Web Application could provide a login.
 
