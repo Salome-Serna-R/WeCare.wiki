@@ -278,17 +278,17 @@ This revised focus on EAFIT University allows We Care to provide specialized, ef
 
 **FR07:** The WeCare application shall provide the eafit students with the ability to register and display a confirmation message immediately.
 
-**FR08:** If the user is logged, the mental health application shall provide the psychologist with the ability to access the patien's history.
+**FR08:** If the user is logged, the WeCare application shall provide the psychologist with the ability to access the patien's history.
 
-**FR09:** After a session with a psychologist the We Care application could provide the EAFIT student with the ability to rate psychologists.
+**FR09:** After a session with a psychologist the WeCare application could provide the patient with the ability to rate psychologists.
 
-**FR10:** We Care application must probvide the EAFIT student with the ability to create personalized reminders for daily activities that promote mental well-being.
+**FR10:** The WeCare application shall provide the eafit students with the ability to create personalized reminders for daily activities.
 
-**FR11:** We Care Application shall provide a journaling module where the students can record their thoughts and emotions daily. 
+**FR11:** The WeCare Application shall provide the eafit students with the ability to write down their thoughts and emotions on a daily basis. 
 
-**FR12:**We Care Application must send daily or weekly motivational quotes to students.
+**FR12:**The WeCare application must send daily or weekly motivational quotes to users.
 
-**FR13:** We Care Application could provide a login.
+**FR13:** The WeCare application could provide a login.
 
 
 ---
