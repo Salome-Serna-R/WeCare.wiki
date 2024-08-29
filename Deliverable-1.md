@@ -280,15 +280,15 @@ This revised focus on EAFIT University allows We Care to provide specialized, ef
 
 **FR08:** If the user is logged, the mental health application shall provide the psychologist with the ability to access the patien's history.
 
-**FR09:** After a session with a psychologist the mental health application could provide the patient with the ability to rate psychologists.
+**FR09:** After a session with a psychologist the We Care application could provide the EAFIT student with the ability to rate psychologists.
 
-**FR10:** The mental health application must probvide the student with the ability to create personalized reminders for daily activities that promote mental well-being.
+**FR10:** We Care application must probvide the EAFIT student with the ability to create personalized reminders for daily activities that promote mental well-being.
 
-**FR11:** The Mental Health Web Application shall provide a journaling module where students can record their thoughts and emotions daily. 
+**FR11:** We Care Application shall provide a journaling module where the students can record their thoughts and emotions daily. 
 
-**FR12:**The Mental Health Web Application must send daily or weekly motivational quotes to patients.
+**FR12:**We Care Application must send daily or weekly motivational quotes to students.
 
-**FR13:** The Mental Health Web Application could provide a login.
+**FR13:** We Care Application could provide a login.
 
 
 ---
