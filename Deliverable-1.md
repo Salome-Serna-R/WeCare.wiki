@@ -268,7 +268,7 @@ This revised focus on EAFIT University allows We Care to provide specialized, ef
 
 **FR02:** The WeCare application shall provide the eafit students with the ability to schedule an appointment inmmediately displaying a successful scheduling message.
 
-**FR03:** The WeCare application shall provide 
+**FR03:** The WeCare application shall provide the eafit students with the ability to post messages on a forum.
 
 **FR04:** If the date of the appointment is approaching then the WeCare application shall send a reminder.
 
