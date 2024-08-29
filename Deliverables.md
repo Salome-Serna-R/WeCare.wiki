@@ -24,3 +24,9 @@ https://eafit-my.sharepoint.com/:x:/g/personal/jfalzaed_eafit_edu_co/EQRTKuvuo79
 
 ![high_level_design](https://github.com/user-attachments/assets/52db041a-6083-48ed-93ad-d5d6cae79f21)
 
+
+## **Deployment model**
+
+![IMG_0237](https://github.com/user-attachments/assets/e66eacc5-dc05-40fa-bdcd-50fd4c977692)
+
+
