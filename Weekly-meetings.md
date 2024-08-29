@@ -251,3 +251,18 @@ This week I will help the team to organize the requirements of the sprint 1 to s
 
 We need to correct the sprint 1 requirements because we were miss understanding the way it was meant to be done.
 
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+Last week I worked with my team doing the corrections of the first deliverable like the requirements because we will need them for the next deliverables
+
+2. What are you going to do this week?
+
+This week I going to start working on the requirement that I have assigned for this sprint and I will see the diagrams that we have to made for the next deliverable.
+
+3. Are there any obstacles in the way?
+
+At the moment I see that we have overcome the obstacles presented above so I see that we are improving.
+
+
