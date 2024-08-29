@@ -18,7 +18,7 @@ The scope of We Care has a well-established limit, which is for the exclusive us
 
 •	**1.3.1. Product perspective:** We Care is a specialized platform that integrates with EAFIT University's mental health services. Unlike other online mental health services, We Care is specifically designed for the university community, adapting to their schedules, needs, and culture.
 
-•	**1.3.2. Product functions:** Even though the main function of our software is online chat, WeCare will also provide multimedia resources such as music or videos that will also help in the treatment process. The user will also be able to make an appointment, as already mentioned, with a specific doctor to start a personalized consultation. The doctor will be able to see the patient's history if he has treated the patient at any time.
+•	**1.3.2. Product functions:** Even though the main function of our software is a forum where users can provide opinions, WeCare will also provide multimedia resources such as music or videos that will also help in the treatment process. The user will also be able to make an appointment, as already mentioned, with a specific doctor to start a personalized consultation. The doctor will be able to see the patient's history if he has treated the patient at any time.
 
 •	**1.3.3. User characteristics:** The users should be one of these ones:
 * EAFIT students: Mainly undergraduate students seeking mental health support.
