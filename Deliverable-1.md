@@ -276,7 +276,7 @@ This revised focus on EAFIT University allows We Care to provide specialized, ef
 
 **FR06:** After the mental health questionnaire has been completed the WeCare application could the eafit students with the ability to display a personalized recomendation based on the results of the questionnaire.
 
-**FR07:** The WeCare application shall provide the eafit students with the ability to register and must display a confirmation into the page that shows that it was made succesfully.
+**FR07:** The WeCare application shall provide the eafit students with the ability to register and display a confirmation message immediately.
 
 **FR08:** If the user is logged the mental health application shall provide the psychologist with the ability to access the patien's history.
 
@@ -288,7 +288,7 @@ This revised focus on EAFIT University allows We Care to provide specialized, ef
 
 **FR12:** When a user receives motivational quotes the Mental Health Web Application must send daily or weekly motivational quotes to users, designed to boost their motivation and well-being. The system must allow personalization of these quotes based on the user’s profile and preferences. 
 
-**FR13:** If a user wants to access the online chat, appointment system, or questionnaires, then the Mental Health Web Application shall provide a login functionality that allows the user to log in and connect to these services.
+**FR13:** The Mental Health Web Application could provide a login.
 
 
 ---
