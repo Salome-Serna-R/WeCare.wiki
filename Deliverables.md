@@ -29,4 +29,10 @@ https://eafit-my.sharepoint.com/:x:/g/personal/jfalzaed_eafit_edu_co/EQRTKuvuo79
 
 ![IMG_0237](https://github.com/user-attachments/assets/e66eacc5-dc05-40fa-bdcd-50fd4c977692)
 
+## **Components model**
+
+
+![componentes_-1](https://github.com/user-attachments/assets/26d96fdf-e906-418d-9dec-5af86540cd56)
+
+
 
