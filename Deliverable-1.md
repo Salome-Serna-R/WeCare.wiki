@@ -264,21 +264,21 @@ This revised focus on EAFIT University allows We Care to provide specialized, ef
 **3.2. Functions**
 
 
-**FR01:** When a user needs immediate mental health assistancethe user support system must contact emergency support that must be available 24/7 incluiding phone calls. 
+**FR01:** The WeCare application should provide the eafit students with the ability to contact emergency support that must be available 24/7.
 
-**FR02:** If a user accesses the appointments section then the Appointment Scheduling System shall display the calendar with availability of appointments in real time and the user can achedule the appoinment easily. 
+**FR02:** The WeCare application shall provide the eafit students with the ability to schedule an appointment inmmediately displaying a successful scheduling message.
 
-**FR03:** If a user needs real-time assistance then the communication module shall provide an online chat feature available 24/7 to connect users with available professionals the system shall provide an online chat functionality with instant response during the availability of professionals. 
+**FR03:** The WeCare application shall provide 
 
-**FR04:** When the date of a scheduled appointment is approaching the appointment scheduling system must send reminders that must have the date, time and user contact information and it be sent in advance, it should include email or SMS notifications. 
+**FR04:** If the date of the appointment is approaching then the WeCare application shall send a reminder.
 
-**FR05:** The mental health application should provide the user with the ability to make the mental health questionnaires and it must display the analysis result.
+**FR05:** The WeCare application could provide the user with the ability to make the mental health questionnaires and it must display the analysis result.
 
-**FR06:** After the mental health questionnaire has been completed the mental health application shall display a personalized recomendation based on the mental health questionnaire.
+**FR06:** After the mental health questionnaire has been completed the WeCare application could the eafit students with the ability to display a personalized recomendation based on the results of the questionnaire.
 
-**FR07:** The mental health application shall provide the user with the ability to register and must display a confirmation into the page that shows that it was made succesfully.
+**FR07:** The WeCare application shall provide the eafit students with the ability to register and must display a confirmation into the page that shows that it was made succesfully.
 
-**FR08:** If the user is logged the mental health application shall provide the psychologist with the ability to access the patien's history that shall contain notes and sesions records.
+**FR08:** If the user is logged the mental health application shall provide the psychologist with the ability to access the patien's history.
 
 **FR09:** After a session with a psychologist the feedback system must allow users to rate psychologists after appointments include star ratings and comments users can submit ratings and reviews. 
 
