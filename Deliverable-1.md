@@ -274,7 +274,7 @@ This revised focus on EAFIT University allows We Care to provide specialized, ef
 
 **FR05:** The WeCare application could provide the user with the ability to make the mental health questionnaires and it must display the analysis result.
 
-**FR06:** After the mental health questionnaire has been completed the WeCare application could the eafit students with the ability to display a personalized recomendation based on the results of the questionnaire.
+**FR06:** After the mental health questionnaire has been completed the WeCare application could provide the eafit students with the ability to display a personalized recomendation based on the results of the questionnaire.
 
 **FR07:** The WeCare application shall provide the eafit students with the ability to register and display a confirmation message immediately.
 
