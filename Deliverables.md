@@ -39,7 +39,7 @@ https://eafit-my.sharepoint.com/:x:/g/personal/jfalzaed_eafit_edu_co/EQRTKuvuo79
 
 ## Data Base Model
 
-![dataBaseModel](https://github.com/user-attachments/assets/d767d391-7934-445c-9fb9-5fac34e5066b)
+![dataBaseModel](https://github.com/user-attachments/assets/014a1670-3aaf-43b5-8166-a4155115c870)
 
 
 
