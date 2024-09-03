@@ -34,7 +34,12 @@ https://eafit-my.sharepoint.com/:x:/g/personal/jfalzaed_eafit_edu_co/EQRTKuvuo79
 
 ![componentes_-1](https://github.com/user-attachments/assets/26d96fdf-e906-418d-9dec-5af86540cd56)
 
+
 #Deliverable 2
 
 ##Data Base Model
+
+![dataBaseModel](https://github.com/user-attachments/assets/d767d391-7934-445c-9fb9-5fac34e5066b)
+
+
 
