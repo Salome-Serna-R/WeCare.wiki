@@ -42,4 +42,7 @@ https://eafit-my.sharepoint.com/:x:/g/personal/jfalzaed_eafit_edu_co/EQRTKuvuo79
 ![dataBaseModel](https://github.com/user-attachments/assets/014a1670-3aaf-43b5-8166-a4155115c870)
 
 
+## Deployment model
+
+![UML Deployment Diagram_ Jukebox System Example (1)](https://github.com/user-attachments/assets/1f1abdb0-59f0-4a12-9fab-84a3bdd4eb30)
 
