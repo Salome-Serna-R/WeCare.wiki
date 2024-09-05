@@ -282,3 +282,18 @@ This week I have to finish the requirement I have assigned and o
 3. Are there any obstacles in the way?
 
 At the moment I see that we have overcome the main obstacle that was the requirements so now I don´t see obstacles.
+
+
+**Nicolas Ruiz Urrea**
+
+1. What did you do last week?
+
+Last week I revewed the requirements of the sprint 1 and organized them to prepare for the sprint 2.
+
+2. What are you going to do this week?
+
+This week I will do the database model and start looking for information to do the integration with the calendar.
+
+3. Are there any obstacles in the way?
+
+At the time we haven't been experiencing any issues.
