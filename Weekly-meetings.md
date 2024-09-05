@@ -266,3 +266,19 @@ This week I going to start working on the requirement that I have assigned for t
 At the moment I see that we have overcome the obstacles presented above so I see that we are improving.
 
 
+# Weekly 7: 04-09-2024
+
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+The last week I made the deployment model and I check with my team the requirements that we have to do on this sprint.
+
+2. What are you going to do this week?
+
+This week I have to finish the requirement I have assigned and o
+
+3. Are there any obstacles in the way?
+
+At the moment I see that we have overcome the main obstacle that was the requirements so now I don´t see obstacles.
