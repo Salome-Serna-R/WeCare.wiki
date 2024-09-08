@@ -297,3 +297,17 @@ This week I will do the database model and start looking for information to do t
 3. Are there any obstacles in the way?
 
 At the time we haven't been experiencing any issues.
+
+**Jhon Fredy Alzate**
+
+1. ¿Qué hiciste la semana pasada?
+
+La semana pasada terminé de organizar los requisitos para poder continuar con  el sprint 2
+
+2. ¿Qué vas a hacer esta semana?
+
+Esta semana haré el modelo de componentes, además de empezar a trabajar en la creación del foro, es decir mi requisito para el sprint 2.
+
+3. ¿Hay algún obstáculo en el camino?
+
+Aún no hemos tenido problemas.
