@@ -278,7 +278,7 @@ This revised focus on EAFIT University allows We Care to provide specialized, ef
 
 **FR07:** The WeCare application shall provide the eafit students with the ability to register and display a confirmation message immediately.
 
-**FR08:** If the user is logged the WeCare application shall provide the psychologist with the ability to access the patien's history.
+**FR08:** The WeCare application shall provide the eafit student with the ability to access mental health content.
 
 **FR09:** After a session with a psychologist the WeCare application could provide the patient with the ability to rate psychologists.
 
