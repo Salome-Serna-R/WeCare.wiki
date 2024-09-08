@@ -1,6 +1,8 @@
 ## **1.   Architecture & Data**
 **1.1.   Deployment Diagram**
 
+![Emergency](https://github.com/user-attachments/assets/b25fe307-c3c4-4e50-b615-6fbe085d0859)
+
 
 **1.2.   Component Diagram**
 
