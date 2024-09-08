@@ -8,6 +8,8 @@
 
 
 **1.3.   Data Model**
+![Imagen de WhatsApp 2024-09-08 a las 18 27 05_c3de5c1f](https://github.com/user-attachments/assets/9502056f-c1ba-4b5b-b841-6af287cdf9b3)
+
 
 ## **2.  Mockups**
 **Home**
