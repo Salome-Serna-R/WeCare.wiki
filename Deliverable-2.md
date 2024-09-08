@@ -27,6 +27,8 @@
 ![8](https://github.com/user-attachments/assets/ee11b61b-416d-4c28-9f83-57fff2b954ec)
 **Appointment**
 ![9](https://github.com/user-attachments/assets/d7ca78ad-0175-4542-9bf5-8e6be9da3127)
+![Agregar un subtítulo](https://github.com/user-attachments/assets/db73a95a-c07c-424d-80bd-e2855bfdf205)
+
 **Forum**
 ![10](https://github.com/user-attachments/assets/dd646e8e-1bff-48bf-a0a2-a7529be0235c)
 ![11](https://github.com/user-attachments/assets/34bdb7db-8017-4bc4-a404-7f803a4639c1)
