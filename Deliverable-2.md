@@ -4,6 +4,7 @@
 
 **1.2.   Component Diagram**
 
+![Blank diagram (1)](https://github.com/user-attachments/assets/d19701c6-54ed-4f82-9f3a-cbf5f53654f1)
 
 
 **1.3.   Data Model**
