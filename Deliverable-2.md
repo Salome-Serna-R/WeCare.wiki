@@ -1,7 +1,7 @@
 ## **1.   Architecture & Data**
 **1.1.   Deployment Diagram**
 
-![Emergency](https://github.com/user-attachments/assets/b25fe307-c3c4-4e50-b615-6fbe085d0859)
+<img width="524" alt="Emergency" src="https://github.com/user-attachments/assets/eb385df2-af1f-485f-8fc1-4506fd7ee8a5">
 
 
 **1.2.   Component Diagram**
