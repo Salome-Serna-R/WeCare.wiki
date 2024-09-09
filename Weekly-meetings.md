@@ -300,14 +300,14 @@ At the time we haven't been experiencing any issues.
 
 **Jhon Fredy Alzate**
 
-1. ¿Qué hiciste la semana pasada?
+1. What did you do last week?
 
-La semana pasada terminé de organizar los requisitos para poder continuar con  el sprint 2
+Last week I finished organizing the requirements to be able to continue with sprint 2
 
-2. ¿Qué vas a hacer esta semana?
+2. What are you going to do this week?
 
-Esta semana haré el modelo de componentes, además de empezar a trabajar en la creación del foro, es decir mi requisito para el sprint 2.
+This week I will do the component model, in addition to starting to work on creating the forum, that is, my requirement for sprint 2.
 
-3. ¿Hay algún obstáculo en el camino?
+3. Are there any obstacles in the way?
 
-Aún no hemos tenido problemas.
+We haven't had any problems yet.
