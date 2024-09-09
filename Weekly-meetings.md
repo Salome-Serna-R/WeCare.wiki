@@ -288,11 +288,11 @@ At the moment I see that we have overcome the main obstacle that was the require
 
 1. What did you do last week?
 
-Last week I revewed the requirements of the sprint 1 and organized them to prepare for the sprint 2.
+Last week I revewed the requirements of the sprint 1 and organized them to prepare for the sprint 2z.
 
 2. What are you going to do this week?
 
-This week I will do the database model and start looking for information to do the integration with the calendar.
+This week I will do the database model and make the requirement meant for this sprint, which is the conexion with google calendar.
 
 3. Are there any obstacles in the way?
 
