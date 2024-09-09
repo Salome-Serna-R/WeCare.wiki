@@ -288,7 +288,7 @@ At the moment I see that we have overcome the main obstacle that was the require
 
 1. What did you do last week?
 
-Last week I revewed the requirements of the sprint 1 and organized them to prepare for the sprint 2z.
+Last week I revewed the requirements of the sprint 1 and organized them to prepare for the sprint 2.
 
 2. What are you going to do this week?
 
@@ -302,7 +302,7 @@ At the time we haven't been experiencing any issues.
 
 1. What did you do last week?
 
-Last week I finished organizing the requirements to be able to continue with sprint 2
+Last week I finished organizing the requirements to be able to continue with sprint 2.
 
 2. What are you going to do this week?
 
