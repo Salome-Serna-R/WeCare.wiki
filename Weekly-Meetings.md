@@ -314,6 +314,20 @@ We haven't had any problems yet.
 
 # Weekly 8: 11-09-2024
 
+**Jhon Fredy Alzate**
+
+1. What did you do last week?
+
+Last week I started working on the requirement to create a Forum where I can post messages, in addition to finishing deliverable 2, and helping with the formulation of the pitch.
+
+2. What are you going to do this week?
+
+This week I will do the introspection of sprint 2, and start with the planning of sprint 3.
+
+3. Are there any obstacles in the way?
+
+We haven't had any problems yet.
+
 
 **Salomé Serna Restrepo**
 
