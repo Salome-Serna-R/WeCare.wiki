@@ -311,3 +311,22 @@ This week I will do the component model, in addition to starting to work on crea
 3. Are there any obstacles in the way?
 
 We haven't had any problems yet.
+
+# Weekly 8: 11-09-2024
+
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+The last week I was preparing for the presentation of this sprint and preparing the pitch that I had to present in class.
+
+2. What are you going to do this week?
+
+This week I have to check the feedback of this deliverable for made the necessary corrections for next sprint and I have to check what we are going to do the next sprint.
+
+3. Are there any obstacles in the way?
+
+At the moment we don’t have any problems.
+
+
