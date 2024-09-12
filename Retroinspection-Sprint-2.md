@@ -5,3 +5,4 @@ We should continue to develop the weekly assignments on time in order to have a 
 We should start tryin
 
 ### What should we stop doing (process problems and bottlenecks)?
+We should stop programming the different requirements at the end of the sprint and start developing them a little earlier.
