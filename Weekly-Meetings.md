@@ -343,4 +343,18 @@ This week I have to check the feedback of this deliverable for made the necessar
 
 At the moment we don’t have any problems.
 
+**Nicolas Ruiz Urrea**
+
+1. What did you do last week?
+
+Last week I did the requierement proposed for the second sprint.
+
+2. What are you going to do this week?
+
+This week I will prepare the sprint 2 expo where we show the advances in the sprint.
+
+3. Are there any obstacles in the way?
+
+At the time we haven't been experiencing any issues.
+
 
