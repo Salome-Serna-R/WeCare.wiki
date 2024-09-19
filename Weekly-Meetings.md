@@ -358,3 +358,18 @@ This week I will prepare the sprint 2 expo where we show the advances in the spr
 At the time we haven't been experiencing any issues.
 
 
+# Weekly 9: 18-09-2024
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+The last week I made in collaboration with my team the retrospection of the second sprint and I check the requirements that we have to do for this sprint. Additionally, we met with the project management guys.
+
+2. What are you going to do this week?
+
+This week I have plan to start developing something of the requirments I are assigned to me and review what thing of the workshops of this week could help us with the project.
+
+3. Are there any obstacles in the way?
+
+At the moment we don’t have any problems.
