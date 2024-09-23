@@ -373,3 +373,17 @@ This week I have plan to start developing something of the requirments I are ass
 3. Are there any obstacles in the way?
 
 At the moment we don’t have any problems.
+
+**Nicolas Ruiz Urrea**
+
+1. What did you do last week?
+
+Last week I prepared the sprint 2 sustentacion with the advances made.
+
+2. What are you going to do this week?
+
+This week I will start looking for the requirements due to this sprint and apply some of the recomendations of the project management team.
+
+3. Are there any obstacles in the way?
+
+At the time we haven't been experiencing any issues.
