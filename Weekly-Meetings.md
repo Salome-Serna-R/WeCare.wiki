@@ -387,3 +387,17 @@ This week I will start looking for the requirements due to this sprint and apply
 3. Are there any obstacles in the way?
 
 At the time we haven't been experiencing any issues.
+
+**Jhon Fredy Alzate**
+
+1. What did you do last week?
+
+Last week I finished polishing release 2.
+
+2. What are you going to do this week?
+
+This week I will start looking at the requirements and planning for sprint two, as well as workshop 3.
+
+3. Are there any obstacles in the way?
+
+So far we haven't had any problems.
