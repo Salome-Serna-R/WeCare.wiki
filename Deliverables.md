@@ -59,6 +59,6 @@ https://eafit-my.sharepoint.com/:x:/g/personal/jfalzaed_eafit_edu_co/EQRTKuvuo79
 
 ## Eslogan
 
-Cuidando tu mente, cuidando tu futuro"
+Cuidando tu mente, cuidando tu futuro
 
 
