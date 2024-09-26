@@ -45,3 +45,20 @@ https://eafit-my.sharepoint.com/:x:/g/personal/jfalzaed_eafit_edu_co/EQRTKuvuo79
 
 ![UML Deployment Diagram_ Jukebox System Example (1)](https://github.com/user-attachments/assets/1f1abdb0-59f0-4a12-9fab-84a3bdd4eb30)
 
+
+
+## Paleta de colores
+
+![AdobeColor-WeCare_Lista](https://github.com/user-attachments/assets/b527207a-6b2c-4515-8569-dd44638c9b7c)
+
+
+## Logotipo
+
+![logotipo](https://github.com/user-attachments/assets/2ee1445a-cb11-4987-943c-7cd24099ecf2)
+
+
+## Eslogan
+
+Cuidando tu mente, cuidando tu futuro"
+
+
