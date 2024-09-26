@@ -401,3 +401,21 @@ This week I will start looking at the requirements and planning for sprint two, 
 3. Are there any obstacles in the way?
 
 So far we haven't had any problems.
+
+
+
+# Weekly 10: 25-09-2024
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+The last week I study the workshop to understand more all the concepts and I analized the recommendation system that we can use it in our project.
+
+2. What are you going to do this week?
+
+This week I have to start working in the requirements for this sprint and I have to implement some recommendations that the project management team gave us to improve for delivery. 
+
+3. Are there any obstacles in the way?
+
+At the moment we don’t have any problems.
