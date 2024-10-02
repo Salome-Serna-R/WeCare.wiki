@@ -434,5 +434,3 @@ This week I will start with everything that is the frontend of the page, startin
 3. Are there any obstacles in the way?
 
 At the moment we don't have any problems.
-
-Translated with DeepL.com (free version)
