@@ -419,3 +419,20 @@ This week I have to start working in the requirements for this sprint and I have
 3. Are there any obstacles in the way?
 
 At the moment we don’t have any problems.
+
+
+**Jhon Fredy Alzate Duque**
+
+1. What did you do last week?
+
+Last week I delivered the second part of workshop 3, in which I made some recommendations with AI.
+
+2. What are you going to do this week?
+
+This week I will start with everything that is the frontend of the page, starting mainly with choosing the styles, colors and everything related to this that will be on the page.
+
+3. Are there any obstacles in the way?
+
+At the moment we don't have any problems.
+
+Translated with DeepL.com (free version)
