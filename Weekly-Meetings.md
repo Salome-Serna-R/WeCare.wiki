@@ -420,6 +420,20 @@ This week I have to start working in the requirements for this sprint and I have
 
 At the moment we don’t have any problems.
 
+**Nicolas Ruiz Urrea**
+
+1. What did you do last week?
+
+Last week I focused with the team in the planning of the third sprint, making clear which are the requirements that need to be done.
+
+2. What are you going to do this week?
+
+This week I will work in the image of the project, including a logo and a solgan for our project.
+
+3. Are there any obstacles in the way?
+
+At the time we haven't been experiencing any issues.
+
 
 **Jhon Fredy Alzate Duque**
 
@@ -451,3 +465,17 @@ This week I have to continue working in the requirements for this sprint and I h
 3. Are there any obstacles in the way?
 
 At the moment we don’t have any problems.
+
+**Nicolas Ruiz Urrea**
+
+1. What did you do last week?
+
+Last week I helped doing some of the project identity matters like our logo.
+
+2. What are you going to do this week?
+
+This week I will start working on the requirements due to this sprint and also I will be starting the imrpovement of the models due to this deliverable.
+
+3. Are there any obstacles in the way?
+
+At the time we haven't been experiencing any issues.
