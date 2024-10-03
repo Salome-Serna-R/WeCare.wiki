@@ -434,3 +434,20 @@ This week I will start with everything that is the frontend of the page, startin
 3. Are there any obstacles in the way?
 
 At the moment we don't have any problems.
+
+
+# Weekly 11: 01-10-2024
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+The last week I was working in the colors that we are gonna implement in our project and checking how we can improve our brand identity.
+
+2. What are you going to do this week?
+
+This week I have to continue working in the requirements for this sprint and I have to start working in the frontend of our project to connect it more with the brand identity.
+
+3. Are there any obstacles in the way?
+
+At the moment we don’t have any problems.
