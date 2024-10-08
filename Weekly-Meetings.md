@@ -479,3 +479,17 @@ This week I will start working on the requirements due to this sprint and also I
 3. Are there any obstacles in the way?
 
 At the time we haven't been experiencing any issues.
+
+**Jhon Fredy Alzate**
+
+1. What did you do last week?
+
+Last week, my group and I created the visual identity for our project
+
+2. What are you going to do this week?
+
+This week I will start working on the requirements for this sprint
+
+3. Are there any obstacles in the way?
+
+So far, we haven't had any problems.
