@@ -493,3 +493,20 @@ This week I will start working on the requirements for this sprint
 3. Are there any obstacles in the way?
 
 So far, we haven't had any problems.
+
+# Weekly 12: 15-10-2024
+
+**Jhon Fredy Alzate**
+
+1. What did you do last week?
+
+Last week, I started working on user registration and login as well as changing the entire frontend to be more aligned with what our site offers
+
+2. What are you going to do this week?
+
+This week I will finish the delivery and work on the pitch
+
+3. Are there any obstacles in the way?
+
+So far, we haven't had any problems.
+
