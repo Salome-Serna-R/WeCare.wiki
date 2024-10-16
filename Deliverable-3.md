@@ -7,7 +7,8 @@
 
 
 ## Component diagram 
-![Blank diagram (2)](https://github.com/user-attachments/assets/5a359ce4-aaac-4901-81bd-e4318be060ba)
+![Blank diagram (3)](https://github.com/user-attachments/assets/08c0d007-319a-41cc-9b69-6f44312e3ece)
+
 
 
 ## Data Model
