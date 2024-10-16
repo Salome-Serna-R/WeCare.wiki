@@ -13,3 +13,17 @@
 
 
 ## Data Model
+
+
+
+# Corporate image 
+
+
+
+# Respository 
+
+
+
+
+
+# Video
