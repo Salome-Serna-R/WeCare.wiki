@@ -510,3 +510,18 @@ This week I will finish the delivery and work on the pitch
 
 So far, we haven't had any problems.
 
+
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+Last week, I finished the library with some basic contents and with the correct filter for the different topics.
+
+2. What are you going to do this week?
+
+This week I will analized the feedback that the teacher gave us to improve for our last sprint
+
+3. Are there any obstacles in the way?
+
+So far, we haven't had any problems.
