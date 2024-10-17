@@ -2,7 +2,7 @@
 
 ## Deployment Diagram 
 
-![deployment_diagram_l](https://github.com/user-attachments/assets/9b8bf327-f232-45c0-8510-dafa21929e02)
+![Emergency (1)](https://github.com/user-attachments/assets/a8f9dc49-0b75-4015-b6d6-9026deb271b6)
 
 
 
