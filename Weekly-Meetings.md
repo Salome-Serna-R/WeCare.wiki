@@ -520,8 +520,8 @@ Last week, I finished the library with some basic contents and with the correct 
 
 2. What are you going to do this week?
 
-This week I will analized the feedback that the teacher gave us to improve for our last sprint
+This week I will analized the feedback that the teacher gave us to improve for our last sprint.
 
 3. Are there any obstacles in the way?
 
-So far, we haven't had any problems.
+At the time there haven't been any problems.
