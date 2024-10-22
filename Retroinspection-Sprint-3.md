@@ -1,8 +1,8 @@
 What should we continue to do (best practices)?
-We should continue to develop the weekly assignments on time in order to have a timely correction from the teacher and to be able to correct everything before the deadline. In addition, we must continue to define what we are going to do in each sprint at the beginning of the sprint, in addition to reviewing the format corresponding to the delivery of the sprint in order to have a clearer idea of what we must do and when we must do it, so we do not run the risk of not delivering on time or having a backlog of tasks.
+We should continue developing in time the requirements so they can be reviewed perfectly working during the sustentacion. We also should keep doing the weeklys in time so we can have a record of what we are doing every week and also we can see if we are delayed with some of the requirements.
 
 What should we start doing (process improvements)?
-We must try to be a little more agile to develop the different sprints, since we are already halfway through the semester and in the next sprint (Sprint 3) we must start to leave our application almost ready.
+We should start to make the sprint planning faster because we are taking a lot of time in that while we could start developing the requirements, this will also help us to have the requirements earlier.
 
 What should we stop doing (process problems and bottlenecks)?
-We should stop programming the different requirements at the end of the sprint and start developing them a little earlier. Another practice in which we are failing a little and we should avoid continuing to do so is the lack of clarity in the presentation of the work, because we tend to take some things for obvious and do not mention them, thus leaving room for more doubts.
+We should stop starting the development of the requirements in a random order, because there are some of the requirements for the sprint that require that other requirement is ready, so we must order ourselves better so that we can do the requirements in the most efficient way, starting the most important requirments for this sprint first, and those that depend on those, make them at the end always taking into account the time we have.
