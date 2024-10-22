@@ -525,3 +525,36 @@ This week I will analized the feedback that the teacher gave us to improve for o
 3. Are there any obstacles in the way?
 
 At the time there haven't been any problems.
+
+
+**Nicolas Ruiz Urrea**
+
+1. What did you do last week?
+
+Last week I finished working in the graphic displaying the searches of the content made by the users.
+
+2. What are you going to do this week?
+
+This week I will prepare the sustentacion and will also finish improving the database model.
+
+3. Are there any obstacles in the way?
+
+At the time we haven't been experiencing any issues.
+
+
+# Weekly 13: 22-10-2024
+
+
+**Nicolas Ruiz Urrea**
+
+1. What did you do last week?
+
+Last week I finished made the sustentacion with my teammates and finished de deliverable 3.
+
+2. What are you going to do this week?
+
+This week I will start making the final adjustments for the final delivery.
+
+3. Are there any obstacles in the way?
+
+At the time we haven't been experiencing any issues.
