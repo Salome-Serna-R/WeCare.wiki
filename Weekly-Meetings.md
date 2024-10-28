@@ -450,7 +450,7 @@ This week I will start with everything that is the frontend of the page, startin
 At the moment we don't have any problems.
 
 
-# Weekly 11: 01-10-2024
+# Weekly 11: 02-10-2024
 
 **Salomé Serna Restrepo**
 
@@ -494,7 +494,7 @@ This week I will start working on the requirements for this sprint
 
 So far, we haven't had any problems.
 
-# Weekly 12: 15-10-2024
+# Weekly 12: 16-10-2024
 
 **Jhon Fredy Alzate**
 
@@ -542,7 +542,7 @@ This week I will prepare the sustentacion and will also finish improving the dat
 At the time we haven't been experiencing any issues.
 
 
-# Weekly 13: 22-10-2024
+# Weekly 13: 23-10-2024
 
 
 **Nicolas Ruiz Urrea**
@@ -573,4 +573,35 @@ This week I have to start correcting the things that I have to improve of the re
 3. Are there any obstacles in the way?
 
 At the time there haven't been any problems.
+
+**Jhon Fredy Alzate**
+
+1. What did you do last week?
+
+Last week I finished deliverable 3, as well as making the presentation and the pitch.
+
+2. What are you going to do this week?
+
+This week I will improve aspects of the project and workshop 4.
+
+3. Are there any obstacles in the way?
+
+So far there have been no problems.
+
+# Weekly 14: 30-10-2024
+
+**Jhon Fredy Alzate**
+
+1. What did you do last week?
+
+Last week I did workshop 3 which was about deployment.
+
+2. What are you going to do this week?
+
+This week I will work on the deployment of the WeCare web application.
+
+3. Are there any obstacles in the way?
+
+So far there have been no problems.
+
 
