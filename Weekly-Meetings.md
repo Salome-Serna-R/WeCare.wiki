@@ -558,3 +558,19 @@ This week I will start making the final adjustments for the final delivery.
 3. Are there any obstacles in the way?
 
 At the time we haven't been experiencing any issues.
+
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+This week I finished the deliverable 3 with my teammates and we analyzed some correction the teacher and the team of Gestion de proyecto gave us.
+
+2. What are you going to do this week?
+
+This week I have to start correcting the things that I have to improve of the requirements I developed.
+
+3. Are there any obstacles in the way?
+
+At the time there haven't been any problems.
+
