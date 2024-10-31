@@ -605,3 +605,18 @@ This week I will work on the deployment of the WeCare web application.
 So far there have been no problems.
 
 
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+Last week I check the requirements I have to develop for the final sprint and I also check what things from the requirements I made for past sprints I have to correct or improve.
+
+2. What are you going to do this week?
+
+This week I have to start developing what I have to do for this spring and I will analized the recommendations that the teacher gave us in the meeting of this week.
+
+3. Are there any obstacles in the way?
+
+At the time there haven't been any problems.
+
+
