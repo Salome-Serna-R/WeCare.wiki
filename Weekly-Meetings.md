@@ -549,7 +549,7 @@ At the time we haven't been experiencing any issues.
 
 1. What did you do last week?
 
-Last week I finished made the sustentacion with my teammates and finished de deliverable 3.
+Last week I finished made the sustentation with my teammates and finished the deliverable 3.
 
 2. What are you going to do this week?
 
@@ -620,3 +620,16 @@ This week I have to start developing what I have to do for this spring and I wil
 At the time there haven't been any problems.
 
 
+**Nicolas Ruiz Urrea**
+
+1. What did you do last week?
+
+Last week I did some adjustments to prepare the last sprint.
+
+2. What are you going to do this week?
+
+This week I will start looking into the requirements left and make improvements in the ones done.
+
+3. Are there any obstacles in the way?
+
+At the time we haven't been experiencing any issues.
