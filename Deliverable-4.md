@@ -38,7 +38,6 @@
 
 ## Data Model
 
-![image](https://github.com/user-attachments/assets/6cb1be5f-d192-4113-83a2-ca8c3d7da396)
 
 # 4. Usability Analysis
 
