@@ -22,6 +22,9 @@
 
 # 2. Infographic
 
+![INFOGRAFIA](https://github.com/user-attachments/assets/5cd10d9c-89d6-4d3e-80b1-f8ea555b60e3)
+
+
 
 # 3. System Design
 
