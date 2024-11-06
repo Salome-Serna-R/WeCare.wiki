@@ -1,4 +1,7 @@
 # 1. Project Requirements
+<h1 style="color: #8B74BD;">Título de Nivel 1</h1>
+<h2 style="color: green;">Título de Nivel 2</h2>
+<h3 style="color: red;">Título de Nivel 3</h3>
 
 | Requirement identifier | Requirement                                                                                                                                                              | Developed (Yes / No) |
 |------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
