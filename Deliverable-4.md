@@ -23,7 +23,7 @@
 
 # 2. Infographic
 
-![INFOGRAFIA](https://github.com/user-attachments/assets/5cd10d9c-89d6-4d3e-80b1-f8ea555b60e3)
+![INFOGRAFIA](https://github.com/user-attachments/assets/d9de8444-e9b2-4f01-be06-da75d7081f8d)
 
 
 
