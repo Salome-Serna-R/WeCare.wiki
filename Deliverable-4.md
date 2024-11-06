@@ -58,7 +58,7 @@ https://github.com/Salome-Serna-R/WeCare.git
 # 8. Project Management
 
 ## 8.1. Backlog
-[Backlog](https://github.com/Salome-Serna-R/WeCare/projects/1)
+[Backlog](https://github.com/users/Salome-Serna-R/projects/1)
 
 ## 8.2. Weekly Meetings
 [Weeklys](https://github.com/Salome-Serna-R/WeCare/wiki/Weekly-Meetings)
