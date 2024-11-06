@@ -27,7 +27,6 @@
 
 ## Deployment Diagram 
 
-![Emergency (1)](https://github.com/user-attachments/assets/a8f9dc49-0b75-4015-b6d6-9026deb271b6)
 
 
 
