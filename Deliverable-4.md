@@ -70,7 +70,7 @@ https://github.com/Salome-Serna-R/WeCare.git
 
 # 9. Sprint Review
 
-## Application Deployed and with Domain
-[WeCare](http://www.wecareeafit.online)
+## Application Deployed with Domain
+# [WeCare](http://www.wecareeafit.online)
 
 
