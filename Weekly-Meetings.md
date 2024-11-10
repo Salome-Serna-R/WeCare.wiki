@@ -633,3 +633,20 @@ This week I will start looking into the requirements left and make improvements 
 3. Are there any obstacles in the way?
 
 At the time we haven't been experiencing any issues.
+
+# Weekly 15: 06-11-2024
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+The last week we met with the teacher to check our progress and I start correcting the deployment diagram with some changes it has.
+
+2. What are you going to do this week?
+
+This week I have to finish my part for the final delivery.
+
+3. Are there any obstacles in the way?
+
+At the moment we don’t have any problems.
+
