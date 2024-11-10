@@ -44,6 +44,16 @@
 
 # 4. Usability Analysis
 
+| Comment / Observation      | Possible improvement action      | Improvement implementation (Yes / No) |
+|----------------------------|----------------------------------|---------------------------------------|
+| Es muy linda e intuitiva  | Puede tener dos páginas diferentes, una para estudiantes y otra para externos de la universidad |  No  |
+|                            |                                  |                                       |
+|                            |                                  |                                       |
+|                            |                                  |                                       |
+|                            |                                  |                                       |
+|                            |                                  |                                       |
+
+
 
 # 5. Future Work
 
