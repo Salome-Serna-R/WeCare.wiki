@@ -49,9 +49,9 @@
 | Comment / Observation      | Possible improvement action      | Improvement implementation (Yes / No) |
 |----------------------------|----------------------------------|---------------------------------------|
 | Es muy linda e intuitiva  | Puede tener dos páginas diferentes, una para estudiantes y otra para externos de la universidad |  No  |
-|                            |                                  |                                       |
-|                            |                                  |                                       |
-|                            |                                  |                                       |
+| Poor view of the appointment section on the phone | Making the page responsive with a class in bootstrap |  Yes  |
+| Not enough appointments available | Adding a database where the doctors can add an appointment |  No  |
+| The reminders only work with gmail | Adding more APIs so the page is compatible with more emails |  No  |
 |                            |                                  |                                       |
 |                            |                                  |                                       |
 
