@@ -59,6 +59,12 @@
 
 # 5. Future Work
 
+- Implementation of a database and a page where the doctors can post appointments for the users to choose while requesting an appointment in the app.
+- Adding more emails that are compatible with the reminders so it can be used in more calendars.
+- Implementation of a questionnaire page where the users can fill a form that will display mental health recommendations based on the answers.
+- Implementation of a rating system after an appointment finished, where the users can rate their experiences with the doctors.
+
+
 # 6. Repository
 
 ```bash
