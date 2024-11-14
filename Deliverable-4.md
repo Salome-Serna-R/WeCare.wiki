@@ -82,6 +82,9 @@ https://github.com/Salome-Serna-R/WeCare.git
 
 # 7. Video
 
+```bash
+https://youtu.be/3yABIoGaH3c
+```
 
 # 8. Project Management
 
