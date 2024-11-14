@@ -49,12 +49,12 @@
 
 | Comment / Observation      | Possible improvement action      | Improvement implementation (Yes / No) |
 |----------------------------|----------------------------------|---------------------------------------|
-| Es muy linda e intuitiva  | Puede tener dos páginas diferentes, una para estudiantes y otra para externos de la universidad |  No  |
+|I would like to have information about the University's University Welfare activities.  | Having different pages for students and external people would be easier have more information |  No  |
 | Poor view of the appointment section on the phone | Making the page responsive with a class in bootstrap |  Yes  |
 | Not enough appointments available | Adding a database where the doctors can add an appointment |  No  |
 | The reminders only work with gmail | Adding more APIs so the page is compatible with more emails |  No  |
-|                            |                                  |                                       |
-|                            |                                  |                                       |
+| It would be amazin to have an interactive IA that can help with mental health assistance. |  Implement an IA server that helps with mental health assistance |    Yes  |
+| It's amazing, but I would like to be able to customize the look of the page, like putting it in dark mode. |  Implement a section where you can customize the style of the page with some defaults. |   Yes   |
 
 
 
@@ -67,6 +67,10 @@
 - Implementation of a questionnaire page where the users can fill a form that will display mental health recommendations based on the answers.
 
 - Implementation of a rating system after an appointment finished, where the users can rate their experiences with the doctors.
+
+- Implementation of a section where the user can customize the style of the page with some default templates.
+
+- Implementation of a IA server that helps with mental assistance.
 
 
 # 6. Repository
