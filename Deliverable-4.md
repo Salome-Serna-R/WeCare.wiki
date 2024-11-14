@@ -31,6 +31,7 @@
 
 ## Deployment Diagram 
 
+![deployment_diagram_final](https://github.com/user-attachments/assets/d24becf3-dbf9-47aa-8931-451dbe13abd8)
 
 
 
