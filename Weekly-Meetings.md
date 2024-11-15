@@ -664,3 +664,22 @@ This week I will prepare for the presentation of the final sprint.
 3. Are there any obstacles in the way?
 
 At the time we haven't been experiencing any issues.
+
+
+
+
+# Weekly 16: 13-11-2024
+
+**Salomé Serna Restrepo**
+
+1. What did you do last week?
+
+The last week I finish the details I have to do and I prepare the pitch for the last deliverable. 
+
+2. What are you going to do this week?
+
+This week I have to meet with my teammates to analyze the recommendations they made to us in the last delivery.
+
+3. Are there any obstacles in the way?
+
+At the moment we don’t have any problems.
