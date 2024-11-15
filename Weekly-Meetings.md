@@ -650,3 +650,17 @@ This week I have to finish my part for the final delivery.
 
 At the moment we don’t have any problems.
 
+
+**Nicolas Ruiz Urrea**
+
+1. What did you do last week?
+
+Last week I made some improvements in the data model and improved some of the prior requirements.
+
+2. What are you going to do this week?
+
+This week I will prepare for the presentation of the final sprint.
+
+3. Are there any obstacles in the way?
+
+At the time we haven't been experiencing any issues.
